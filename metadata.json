@@ -1,0 +1,6 @@
+{
+  "name": "Manual TEAmparo - Diretrizes e Boas Práticas",
+  "description": "Guia interativo contendo todas as diretrizes, qualificações e formulários oficiais do programa TEAmparo da Unimed Natal para prestadores de terapias interdisciplinares para neurodivergentes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
