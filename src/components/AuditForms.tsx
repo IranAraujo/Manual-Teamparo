@@ -7,15 +7,12 @@ import { useState } from 'react';
 import { 
   FileText, 
   UserCheck, 
-  Calendar, 
   Plus, 
   Trash2, 
   Download, 
   Check, 
   FileSignature, 
   CheckSquare, 
-  Sparkles,
-  RefreshCw,
   Clock
 } from 'lucide-react';
 import { anexo1Template, anexo2Schema, anexo3Schema } from '../data/manualContent';
@@ -335,25 +332,16 @@ export default function AuditForms() {
     </div>
   );
 }
-
 // ----------------------------------------------------
 // ANEXO 1 - EXEMPLO DO TERMO DE COMPROMISSO
 // ----------------------------------------------------
 function Anexo1Form({ onToast }: { onToast: (msg: string) => void }) {
-  const [paciente, setPaciente] = useState<string>('Iran Santos de Araujo');
-  const [repLegal, setRepLegal] = useState<string>('Maria Aparecida Araujo');
-  const [terapia, setTerapia] = useState<string>('Terapia Ocupacional & Fonoaudiologia (ABA)');
-  const [dataTermo, setDataTermo] = useState<string>('2026-06-16');
-  const [consentChecked, setConsentChecked] = useState<boolean>(true);
+  const [paciente, setPaciente] = useState<string>('');
+  const [repLegal, setRepLegal] = useState<string>('');
+  const [terapia, setTerapia] = useState<string>('');
+  const [dataTermo, setDataTermo] = useState<string>('');
+  const [consentChecked, setConsentChecked] = useState<boolean>(false);
   const [signed, setSigned] = useState<boolean>(false);
-
-  const prefillSample = () => {
-    setPaciente('Mateus Araujo Santos');
-    setRepLegal('Iran S. Araujo');
-    setTerapia('Terapia Comportamental Intensiva ABA');
-    setDataTermo('2026-06-16');
-    onToast("Formulário preenchido com dados de teste do TEAmparo!");
-  };
 
   const handleExport = () => {
     if (!consentChecked) {
@@ -445,15 +433,6 @@ function Anexo1Form({ onToast }: { onToast: (msg: string) => void }) {
           </h3>
           <p className="text-emerald-800 text-xs mt-1">{anexo1Template.subtitle}</p>
         </div>
-        <button
-          id="anexo1-prefill"
-          type="button"
-          onClick={prefillSample}
-          className="py-2 px-3 text-xs bg-emerald-800 text-white rounded-lg font-bold hover:bg-emerald-900 transition-all flex items-center gap-1.5 whitespace-nowrap self-start sm:self-center"
-        >
-          <Sparkles className="h-3.5 w-3.5" />
-          <span>Dados do TEAmparo</span>
-        </button>
       </div>
 
       <p className="text-gray-600 text-xs italic bg-slate-55 p-3.5 rounded-xl border border-slate-100 leading-relaxed font-medium">
@@ -567,18 +546,18 @@ function Anexo1Form({ onToast }: { onToast: (msg: string) => void }) {
 // ----------------------------------------------------
 function Anexo2Form({ onToast }: { onToast: (msg: string) => void }) {
   const [formData, setFormData] = useState<Record<string, string>>({
-    clinica: 'Clínica de Multiterapias TEAmparo - Capim Macio',
-    dataEntrada: '2026-06-16',
-    beneficiario: 'Iran Santos de Araujo',
-    cartaoUnimed: '062226848293992',
-    idade: '7',
-    cpf: '745.293.109-02',
-    responsavel: 'Maria Aparecida Araujo',
-    endereco: 'Av. Engenheiro Roberto Freire, 1024, Natal/RN',
-    diagnostico: 'CID F84.0 - Transtorno do Espectro Autista com Nível 2 de Suporte (Ano do Diagnóstico: 2024)',
-    agenda: 'Fonoaudiologia (Integração ABA): 4 horas semanais.\nTerapia Ocupacional (Integração Sensorial): 2 horas semanais.\nPsicologia Cognitivo-Comportamental: 2 horas semanais.',
-    parecer: 'O menor demonstra evolução na atenção conjunta e engajamento social adequado. Houve decréscimo em comportamentos de recusas e agitações motoras a partir de novos métodos de rota sensorial implementados. Aponta-se excelente progresso do paciente na escola.',
-    plano: 'Fonoaudiologia: Desenvolvimento da linguagem pragmática com vocalizações. Metas de 6 meses.\nTerapia Ocupacional: Regulação de stress tátil, equilíbrio dinâmico e treinos funcionais de AVD (autonomia em solo alimentícia).'
+    clinica: '',
+    dataEntrada: '',
+    beneficiario: '',
+    cartaoUnimed: '',
+    idade: '',
+    cpf: '',
+    responsavel: '',
+    endereco: '',
+    diagnostico: '',
+    agenda: '',
+    parecer: '',
+    plano: ''
   });
 
   const handleInputChange = (field: string, val: string) => {
@@ -586,24 +565,6 @@ function Anexo2Form({ onToast }: { onToast: (msg: string) => void }) {
       ...formData,
       [field]: val
     });
-  };
-
-  const prefillSample = () => {
-    setFormData({
-      clinica: 'Espaço Multiterapias Unimed Natal',
-      dataEntrada: '2026-06-16',
-      beneficiario: 'Mateus Santos Araujo',
-      cartaoUnimed: '062334819383921',
-      idade: '5',
-      cpf: '439.102.930-11',
-      responsavel: 'Iran S. Araujo',
-      endereco: 'Rua das Neves, 321, Cidade Alta, Natal/RN',
-      diagnostico: 'CID F84.0 - Autismo Clínico com Nível 1 de Suporte (Ano do Diagnóstico: 2023)',
-      agenda: 'Psicologia ABA: 2h/semana (Seg 9h às 11h)\nFonoaudiologia (PECS): 2h/semana (Qui 10h às 12h)',
-      parecer: 'A criança obteve avanços importantes na comunicação verbal e tolerância ao desescalonamento na escola. Houve excelente cooperatividade da família no treino parental com o preenchimento de mídias de acompanhamento domiciliar.',
-      plano: 'Desenvolver linguagem receptiva e treino de transição de cenários. Reavaliação prevista em 6 meses com aplicação do M-CHAT.'
-    });
-    onToast("Formulário preenchido com dados de teste do TEAmparo!");
   };
 
   const handleExport = () => {
@@ -676,15 +637,6 @@ function Anexo2Form({ onToast }: { onToast: (msg: string) => void }) {
           </h3>
           <p className="text-emerald-800 text-xs mt-1">{anexo2Schema.subtitle}</p>
         </div>
-        <button
-          id="anexo2-prefill"
-          type="button"
-          onClick={prefillSample}
-          className="py-2 px-3 text-xs bg-emerald-800 text-white rounded-lg font-bold hover:bg-emerald-900 transition-all flex items-center gap-1.5 whitespace-nowrap self-start sm:self-center"
-        >
-          <Sparkles className="h-3.5 w-3.5" />
-          <span>Dados do TEAmparo</span>
-        </button>
       </div>
 
       {/* Grid for parameters */}
@@ -703,7 +655,6 @@ function Anexo2Form({ onToast }: { onToast: (msg: string) => void }) {
               className="w-full bg-white border border-gray-300 rounded-lg p-2 text-sm text-slate-800 font-semibold"
               value={formData[f.name] || ''}
               onChange={(e) => handleInputChange(f.name, e.target.value)}
-              placeholder={f.placeholder}
             />
           </div>
         ))}
@@ -725,7 +676,6 @@ function Anexo2Form({ onToast }: { onToast: (msg: string) => void }) {
               value={formData[t.id] || ''}
               onChange={(e) => handleInputChange(t.id, e.target.value)}
               className="w-full bg-white border border-gray-300 rounded-xl p-3 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-emerald-700 font-sans"
-              placeholder={t.placeholder || (t.instructions ? 'Digite aqui as informações de acordo com as instruções...' : '')}
             />
             {t.instructions && (
               <span className="block text-[11px] text-gray-500 italic mt-0.5 leading-relaxed">{t.instructions}</span>
@@ -764,22 +714,19 @@ interface FrequenciaRow {
 
 function Anexo3Form({ onToast }: { onToast: (msg: string) => void }) {
   const [header, setHeader] = useState<Record<string, string>>({
-    nomeClinica: 'Espaço de Multiterapias Unimed Natal',
-    terapia: 'Fonoaudiologia (Linguagem)',
-    paciente: 'Iran Santos de Araujo',
-    carteira: '062226848293992',
-    responsaveis: 'Maria Aparecida Araujo',
-    telefone: '(84) 99882-1262',
-    mesExecucao: 'Junho / 2026',
-    localTerapia: 'Rua Apodi, Cidade Alta, Natal',
-    profissionalRef: 'Talitha Almeida Fernandes - CRP 17/1981'
+    nomeClinica: '',
+    terapia: '',
+    paciente: '',
+    carteira: '',
+    responsaveis: '',
+    telefone: '',
+    mesExecucao: '',
+    localTerapia: '',
+    profissionalRef: ''
   });
 
   const [rows, setRows] = useState<FrequenciaRow[]>([
-    { id: 1, data: '2026-06-03', horarioInicio: '08:00', horarioFim: '08:40', sessoes: 1, responsavelAssinou: true, profissionalAssinou: true },
-    { id: 2, data: '2026-06-05', horarioInicio: '08:00', horarioFim: '08:40', sessoes: 1, responsavelAssinou: true, profissionalAssinou: true },
-    { id: 3, data: '2026-06-10', horarioInicio: '08:00', horarioFim: '08:40', sessoes: 1, responsavelAssinou: true, profesionalAssinou: true } as unknown as FrequenciaRow,
-    { id: 4, data: '2026-06-12', horarioInicio: '08:00', horarioFim: '08:40', sessoes: 1, responsavelAssinou: true, profissionalAssinou: false }
+    { id: 1, data: '', horarioInicio: '', horarioFim: '', sessoes: 1, responsavelAssinou: false, profissionalAssinou: false }
   ]);
 
   const handleHeaderChange = (field: string, val: string) => {
@@ -788,14 +735,13 @@ function Anexo3Form({ onToast }: { onToast: (msg: string) => void }) {
 
   const handleAddRow = () => {
     const nextId = rows.length > 0 ? Math.max(...rows.map(r => r.id)) + 1 : 1;
-    const todayStr = '2026-06-16';
     setRows([
       ...rows,
       {
         id: nextId,
-        data: todayStr,
-        horarioInicio: '14:00',
-        horarioFim: '14:40',
+        data: '',
+        horarioInicio: '',
+        horarioFim: '',
         sessoes: 1,
         responsavelAssinou: false,
         profissionalAssinou: false
@@ -809,27 +755,6 @@ function Anexo3Form({ onToast }: { onToast: (msg: string) => void }) {
 
   const handleRowChange = (id: number, key: keyof FrequenciaRow, val: any) => {
     setRows(rows.map(r => r.id === id ? { ...r, [key]: val } : r));
-  };
-
-  const handlePrefill = () => {
-    setHeader({
-      nomeClinica: 'Clínica Integradora de Terapias Especiais',
-      terapia: 'Terapia Ocupacional (Integração Sensorial)',
-      paciente: 'Mateus Santos Araujo',
-      carteira: '062110293021932',
-      responsaveis: 'Iran S. Araujo',
-      telefone: '(84) 99182-4439',
-      mesExecucao: 'Junho / 2026',
-      localTerapia: 'Unidade Capim Macio, Natal/RN',
-      profissionalRef: 'Priscila Acsa - CREFITO 231969-F'
-    });
-    setRows([
-      { id: 1, data: '2026-06-02', horarioInicio: '09:00', horarioFim: '09:40', sessoes: 1, responsavelAssinou: true, profissionalAssinou: true },
-      { id: 2, data: '2026-06-04', horarioInicio: '09:00', horarioFim: '09:40', sessoes: 1, responsavelAssinou: true, profissionalAssinou: true },
-      { id: 3, data: '2026-06-09', horarioInicio: '09:00', horarioFim: '09:40', sessoes: 1, responsavelAssinou: true, profissionalAssinou: true },
-      { id: 4, data: '2026-06-11', horarioInicio: '09:00', horarioFim: '09:40', sessoes: 1, responsavelAssinou: true, profissionalAssinou: true }
-    ]);
-    onToast("Frequência preenchida com dados reais de T.O.!");
   };
 
   const totalSessions = rows.reduce((acc, r) => acc + (Number(r.sessoes) || 0), 0);
@@ -938,15 +863,6 @@ function Anexo3Form({ onToast }: { onToast: (msg: string) => void }) {
           </h3>
           <p className="text-emerald-800 text-xs mt-1">Controle Manual Exclusivo para Clínicas sem Biometria Facial Activa (Seção 4.12)</p>
         </div>
-        <button
-          id="anexo3-prefill"
-          type="button"
-          onClick={handlePrefill}
-          className="py-2 px-3 text-xs bg-emerald-800 text-white rounded-lg font-bold hover:bg-emerald-900 transition-all flex items-center gap-1.5 whitespace-nowrap self-start sm:self-center"
-        >
-          <Sparkles className="h-3.5 w-3.5" />
-          <span>Dados do TEAmparo</span>
-        </button>
       </div>
 
       <div className="bg-yellow-50 p-3.5 rounded-xl text-xs text-yellow-800 border border-yellow-100 italic leading-relaxed">

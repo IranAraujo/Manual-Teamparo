@@ -56,7 +56,7 @@ export const anexo2Schema = {
     { label: "Clínica / Prestador", name: "clinica", type: "text" },
     { label: "Data de Entrada", name: "dataEntrada", type: "date" },
     { label: "Beneficiário", name: "beneficiario", type: "text" },
-    { label: "Cartão Unimed", name: "cartaoUnimed", type: "text", placeholder: "Ex: 062xxxxxxxx" },
+    { label: "Cartão Unimed", name: "cartaoUnimed", type: "text" },
     { label: "Idade", name: "idade", type: "number" },
     { label: "CPF", name: "cpf", type: "text" },
     { label: "Nome do Responsável", name: "responsavel", type: "text" },
@@ -65,13 +65,11 @@ export const anexo2Schema = {
   textareas: [
     {
       id: "diagnostico",
-      label: "Diagnóstico com Nível de Suporte / Complexidade (Se Aplicável) e Ano do Diagnóstico",
-      placeholder: "Ex: F84.0 - Autismo Nível 2 de Suporte (Ano do Diagnóstico: 2024)"
+      label: "Diagnóstico com Nível de Suporte / Complexidade (Se Aplicável) e Ano do Diagnóstico"
     },
     {
       id: "agenda",
-      label: "Agenda Terapêutica – Carga Horária Diária e Semanal por Especialidade",
-      placeholder: "Ex: Fonoaudiologia (ABA): 4h/semana (Seg/Qua 8h às 10h), T.O. (I.S.): 2h/semana (Ter/Qui 9h às 10h)"
+      label: "Agenda Terapêutica – Carga Horária Diária e Semanal por Especialidade"
     },
     {
       id: "parecer",
