@@ -140,6 +140,8 @@ export const chapters18to22: ChannelContent[] = [
     title: "Acolhimento aos Beneficiários no Núcleo de Cuidado Integrado",
     introduction: "O Núcleo de Cuidado Integrado opera na Rua Apodi, nº 228, Cidade Alta, Natal/RN, gerenciando o atendimento especializado para beneficiários com classificação do CID F84 (Transtornos Globais do Desenvolvimento).",
     illustrationType: "reception",
+    imageSrc: "/illustrations/cap18.jpg",
+    imageCaption: "Acolhimento aos beneficiários no Núcleo de Cuidado Integrado (Rua Apodi, nº 228).",
     subsections: [
       {
         id: "sub-18-1",
@@ -161,6 +163,8 @@ export const chapters18to22: ChannelContent[] = [
     title: "Avaliação Inicial das Requisições - Auditoria Prévia",
     introduction: "Define a jornada burocrática e documental necessária para a concessão segura das autorizações de faturamento das terapias multiprofissionais.",
     illustrationType: "admin",
+    imageSrc: "/illustrations/cap19.jpg",
+    imageCaption: "Avaliação inicial das requisições e canais de auditoria médica prévia.",
     subsections: [
       {
         id: "sub-19-1",
@@ -183,6 +187,8 @@ export const chapters18to22: ChannelContent[] = [
     title: "Sobre a Biometria Facial",
     introduction: "A autenticação facial facial obrigatória garante a presença física conjunta no setting clínico e previne fraudes, estruturando a prestação idônea das terapias do neurodesenvolvimento.",
     illustrationType: "biometrics",
+    imageSrc: "/illustrations/cap20.jpg",
+    imageCaption: "Validação biométrica facial e protocolo de biometria especial (Lei Estadual nº 12.691/2026).",
     subsections: [
       {
         id: "sub-20-1",
@@ -231,6 +237,8 @@ export const chapters18to22: ChannelContent[] = [
     title: "Matriz de Riscos e Planos de Contingência",
     introduction: "Informa as diretrizes de proteção recomendadas para mitigar rupturas operacionais do atendimento clínico multiprofissional.",
     illustrationType: "risks",
+    imageSrc: "/illustrations/cap21.jpg",
+    imageCaption: "Matriz de riscos operacionais e planos de contingência técnica.",
     subsections: [
       {
         id: "sub-21-1",
@@ -247,6 +255,8 @@ export const chapters18to22: ChannelContent[] = [
     title: "Requisitos Avaliados na Visita de Qualificação do Prestador",
     introduction: "Regulamenta os parâmetros qualitativos vistoriados presencialmente pelas equipes da auditoria especializada de acordo com o Artigo 51 da RDC nº 63/2011 da ANVISA.",
     illustrationType: "checklist",
+    imageSrc: "/illustrations/cap22.jpg",
+    imageCaption: "Checklist de vistoria presencial de qualificação técnico-assistencial ANVISA.",
     subsections: [
       {
         id: "sub-22-1",
@@ -265,6 +275,8 @@ interface ChannelContent {
   title: string;
   introduction: string;
   illustrationType: string;
+  imageSrc?: string;
+  imageCaption?: string;
   subsections: {
     id: string;
     title: string;

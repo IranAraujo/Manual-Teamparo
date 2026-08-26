@@ -23,6 +23,11 @@ export default function App() {
     setSelectedChapterId('chap-1');
   };
 
+  const handleSelectChapterFromIntro = (id: string) => {
+    setSelectedChapterId(id);
+    setActiveTab('manual');
+  };
+
   useEffect(() => {
     // Scroll the desktop viewport container to the top
     const viewport = document.getElementById('main-content-viewport');
@@ -59,7 +64,7 @@ export default function App() {
         {/* Content routing switcher */}
         <div id="viewport-container" className="flex-1 max-w-5xl mx-auto w-full space-y-6">
           {activeTab === 'intro' && (
-            <Intro onStartGuide={handleStartGuide} />
+            <Intro onStartGuide={handleStartGuide} onSelectChapter={handleSelectChapterFromIntro} />
           )}
 
           {activeTab === 'manual' && (

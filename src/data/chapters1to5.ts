@@ -40,6 +40,8 @@ export const chapters1to5: Chapter[] = [
     title: "Sobre o Manual de Diretrizes e Boas Práticas",
     introduction: "O Manual de Boas Práticas para os Prestadores de Serviços de Terapias Especializadas atuantes na assistência de pessoas Neurodivergentes surgiu da necessidade de orientação aos profissionais e prestadores de serviços, quanto à padronização da qualidade assistencial que deve ser ofertada pela rede credenciada e não credenciada. Além disso, apresenta os principais pilares que fundamentam uma prática assistencial segura, ética, humanizada e baseada em evidências científicas, direcionadas à assistência de pessoas neurodivergentes.",
     illustrationType: "manual",
+    imageSrc: "/illustrations/cap1.jpg",
+    imageCaption: "Equipe multidisciplinar alinhando diretrizes e padrões de qualidade assistencial.",
     subsections: [
       {
         id: "sub-1-1",
@@ -70,6 +72,8 @@ export const chapters1to5: Chapter[] = [
     title: "Sobre o Programa TEAmparo",
     introduction: "Considerando a necessidade de fortalecimento contínuo da qualidade assistencial na rede, especialmente diante da identificação de casos com evolução terapêutica limitada ou ausência de desfechos clínicos e funcionais consistentes, a Assessoria Médica e a Auditoria em Terapias Especializadas, em parceria com a Gerência de Terapias Especiais e a Gerência dos Espaços de Multiterapias da Unimed Natal, instituíram em outubro de 2025 o Projeto TEAMPARO, que iniciou-se com a realização de Rodas de Conversa e Escuta Qualificada com Famílias de beneficiários.",
     illustrationType: "teamparo",
+    imageSrc: "/illustrations/cap2.jpg",
+    imageCaption: "Rodas de conversa e acolhimento com famílias e equipe multiprofissional no Programa TEAmparo.",
     bullets: [
       "Na efetividade clínica e funcional das intervenções;",
       "Na sustentabilidade e continuidade do cuidado;",
@@ -146,6 +150,8 @@ export const chapters1to5: Chapter[] = [
     title: "Sobre a Auditoria em Terapias para Neurodivergentes",
     introduction: "O auditor é o profissional responsável por garantir a conformidade de produtos e processos internos de uma organização, atestando sua eficácia por meio de análises e relatórios precisos. Seu papel exige habilidades de planejamento estratégico, conhecimento técnico robusto e comunicação efetiva e não violenta.",
     illustrationType: "auditor",
+    imageSrc: "/illustrations/cap3.jpg",
+    imageCaption: "Auditoria especializada em terapias: diálogo construtivo e garantia de conformidade técnica.",
     subsections: [
       {
         id: "sub-3-1",
@@ -189,6 +195,8 @@ export const chapters1to5: Chapter[] = [
     title: "Diretrizes Administrativas",
     introduction: "As Diretrizes Administrativas regem os parâmetros operacionais mínimos exigidos dos prestadores de serviços auditados, garantindo a rastreabilidade das informações e a conformidade regulatória junto à ANS.",
     illustrationType: "admin",
+    imageSrc: "/illustrations/cap4.jpg",
+    imageCaption: "Diretrizes administrativas, recepção acolhedora e controle de fluxo assistencial.",
     subsections: [
       {
         id: "sub-4-0",
@@ -325,6 +333,8 @@ export const chapters1to5: Chapter[] = [
     title: "Diretrizes Técnicas",
     introduction: "As diretrizes técnicas orientam o exercício científico, ético e legal da assistência multidisciplinar, determinando critérios para registros clínicos, segurança na estrutura física e recursos obrigatórios para o tratamento de neurodivergentes.",
     illustrationType: "technical",
+    imageSrc: "/illustrations/cap5.jpg",
+    imageCaption: "Sala especializada de Terapia Ocupacional e Integração Sensorial com infraestrutura de segurança.",
     subsections: [
       {
         id: "sub-5-1",

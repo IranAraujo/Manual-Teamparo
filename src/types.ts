@@ -24,6 +24,8 @@ export interface Chapter {
   bullets?: string[];
   callout?: string;
   illustrationType: 'manual' | 'teamparo' | 'auditor' | 'admin' | 'technical' | 'not-credentialed' | 'parental' | 'family' | 'school' | 'crisis' | 'discharge' | 'qualification' | 'coverage' | 'nonconformity' | 'glosa' | 'reception' | 'biometrics' | 'risks' | 'checklist' | 'references';
+  imageSrc?: string;
+  imageCaption?: string;
 }
 
 export interface RiskItem {

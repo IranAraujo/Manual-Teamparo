@@ -148,6 +148,8 @@ export const chapters12to17: Chapter[] = [
     title: "Requisitos para Qualificação Profissional",
     introduction: "A qualificação profissional é um elemento crítico de garantia de qualidade, pois assegura que as intervenções terapêuticas sejam realizadas por especialistas tecnicamente capacitados, com formação adequada e registros atualizados junto à operadora.",
     illustrationType: "qualification",
+    imageSrc: "/illustrations/cap12.jpg",
+    imageCaption: "Especialistas certificados e critérios mínimos de qualificação profissional.",
     subsections: [
       {
         id: "sub-12-1",
@@ -164,6 +166,8 @@ export const chapters12to17: Chapter[] = [
     title: "Diretriz sobre Cobertura de Métodos e Abordagens",
     introduction: "Regula o escopo e coberturas de atendimento técnico especializado com base nas resoluções da Agência Nacional de Saúde Suplementar (ANS).",
     illustrationType: "coverage",
+    imageSrc: "/illustrations/cap13.jpg",
+    imageCaption: "Cobertura integrada de métodos e abordagens baseadas em evidências científicas.",
     subsections: [
       {
         id: "sub-13-1",
@@ -183,6 +187,8 @@ export const chapters12to17: Chapter[] = [
     title: "Sobre as Não Conformidades",
     introduction: "As não conformidades compreendem condutas, registros, omissões ou execuções físicas fora dos marcos técnicos, legais ou contratuais, expondo o paciente a riscos ou inviabilizando a auditoria.",
     illustrationType: "nonconformity",
+    imageSrc: "/illustrations/cap14.jpg",
+    imageCaption: "Auditoria de conformidade: rastreabilidade e integridade dos registros assistenciais.",
     subsections: [
       {
         id: "sub-14-1",
@@ -211,6 +217,8 @@ export const chapters12to17: Chapter[] = [
     title: "Sobre os Processos de Glosas",
     introduction: "Instrui sobre os procedimentos regulatórios de recusa do faturamento de itens fora da conformidade contratual ou sem comprovação técnica.",
     illustrationType: "glosa",
+    imageSrc: "/illustrations/cap15.jpg",
+    imageCaption: "Processos e modalidades de glosas: conciliação e liquidação financeira transparente.",
     subsections: [
       {
         id: "sub-15-1",
@@ -229,6 +237,8 @@ export const chapters12to17: Chapter[] = [
     title: "Codificações por Motivos de Glosas",
     introduction: "A Unimed Natal adota a codificação de glosas padronizada pela ANS por meio da Tabela 38 de Terminologia do padrão TISS.",
     illustrationType: "glosa",
+    imageSrc: "/illustrations/cap16.jpg",
+    imageCaption: "Tabela 38 Padrão TISS / ANS: codificação estruturada de motivos de glosa.",
     subsections: [
       {
         id: "sub-16-1",
@@ -248,6 +258,8 @@ export const chapters12to17: Chapter[] = [
     title: "Processos de Contestação ou Recurso de Glosas",
     introduction: "Informa os parâmetros e prazos legais para que os prestadores exerçam o direito de defesa referente a faturamentos não acatados.",
     illustrationType: "glosa",
+    imageSrc: "/illustrations/cap17.jpg",
+    imageCaption: "Processos de contestação e recurso de glosas com evidências técnicas fundamentadas.",
     subsections: [
       {
         id: "sub-17-1",

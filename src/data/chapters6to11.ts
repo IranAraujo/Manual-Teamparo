@@ -7,6 +7,8 @@ export const chapters6to11: Chapter[] = [
     title: "Sobre a Prestação de Serviços por Clínicas Não Credenciadas",
     introduction: "Regula o acompanhamento e regulação técnica de prestadores que realizam atendimentos por liminares ou acordos judiciais.",
     illustrationType: "not-credentialed",
+    imageSrc: "/illustrations/cap6.jpg",
+    imageCaption: "Padrão sanitário e regulatório unificado em toda a rede assistencial.",
     subsections: [
       {
         id: "sub-6-1",
@@ -24,6 +26,8 @@ export const chapters6to11: Chapter[] = [
     title: "Sobre a Orientação e o Treino Parental",
     introduction: "A cooperação familiar é um pilar de sustentabilidade nos resultados terapêuticos de pacientes neurodivergentes.",
     illustrationType: "parental",
+    imageSrc: "/illustrations/cap7.jpg",
+    imageCaption: "Treinamento parental: capacitação estruturada de pais como agentes terapêuticos ativos no lar.",
     subsections: [
       {
         id: "sub-7-1",
@@ -57,6 +61,8 @@ export const chapters6to11: Chapter[] = [
     title: "Sobre o Papel da Família e o Contrato Terapêutico",
     introduction: "O papel formal e jurídico da família e o estabelecimento de um contrato de tratamento transparente são indissociáveis para a eficácia do percurso clínico do paciente neurodivergente.",
     illustrationType: "family",
+    imageSrc: "/illustrations/cap8.jpg",
+    imageCaption: "Coparticipação familiar e termo de consentimento livre e esclarecido (TCLE).",
     subsections: [
       {
         id: "sub-8-1",
@@ -107,6 +113,8 @@ export const chapters6to11: Chapter[] = [
     title: "Sobre o Papel da Escola",
     introduction: "A consolidação e a generalização do aprendizado do beneficiário neurodivergente transcendem a clínica, necessitando de uma estreita articulação com as instituições de ensino.",
     illustrationType: "school",
+    imageSrc: "/illustrations/cap9.jpg",
+    imageCaption: "Interlocução com a escola e suporte à inclusão escolar do aluno neurodivergente.",
     subsections: [
       {
         id: "sub-9-1",
@@ -138,6 +146,8 @@ export const chapters6to11: Chapter[] = [
     title: "Protocolo de Gerenciamento de Crises Comportamentais",
     introduction: "Informa os padrões obrigatórios para o manejo protetivo de desorganizações sensoriais graves e picos de agressividade física em conformidade com as diretrizes de direitos humanos.",
     illustrationType: "crisis",
+    imageSrc: "/illustrations/cap10.jpg",
+    imageCaption: "Manejo seguro de crises e sala de autorregulação/descompressão sensorial.",
     subsections: [
       {
         id: "sub-10-1",
@@ -157,6 +167,8 @@ export const chapters6to11: Chapter[] = [
     title: "Da Alta Terapêutica",
     introduction: "Regulamenta o processo técnico, ético e planejado de descontinuidade do tratamento com base nos desfechos clínicos e ganhos sustentáveis de autonomia funcional.",
     illustrationType: "discharge",
+    imageSrc: "/illustrations/cap11.jpg",
+    imageCaption: "Celebração de conquistas funcionais e transição de alta terapêutica planejada.",
     subsections: [
       {
         id: "sub-11-1",

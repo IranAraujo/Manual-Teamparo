@@ -23,7 +23,7 @@ import {
   UserPlus, 
   Heart, 
   Search, 
-  Maximize, 
+  Maximize2, 
   AlertOctagon, 
   ClipboardCheck, 
   FileText, 
@@ -39,7 +39,9 @@ import {
   UserCheck,
   ChevronLeft,
   ChevronRight,
-  ChevronDown
+  ChevronDown,
+  Clock,
+  X
 } from 'lucide-react';
 import QuickTools from './QuickTools';
 
@@ -50,9 +52,15 @@ interface Props {
 }
 
 export default function ChapterRenderer({ chapter, onSelectChapter, onSelectTab }: Props) {
+  const [isLightboxOpen, setIsLightboxOpen] = useState<boolean>(false);
   const currentIdx = allChapters.findIndex(c => c.id === chapter.id);
   const prevChapter = currentIdx > 0 ? allChapters[currentIdx - 1] : null;
   const nextChapter = currentIdx < allChapters.length - 1 ? allChapters[currentIdx + 1] : null;
+
+  // Approximate reading time calculation based on text volume
+  const wordCount = (chapter.introduction || '').split(/\s+/).length + 
+    (chapter.subsections || []).reduce((acc, sub) => acc + sub.content.join(' ').split(/\s+/).length, 0);
+  const readingTimeMin = Math.max(2, Math.ceil(wordCount / 160));
 
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -62,29 +70,136 @@ export default function ChapterRenderer({ chapter, onSelectChapter, onSelectTab 
     }
   }, [chapter.id]);
 
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setIsLightboxOpen(false);
+    };
+    if (isLightboxOpen) {
+      window.addEventListener('keydown', handleKeyDown);
+    }
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [isLightboxOpen]);
+
   return (
     <div id={`chapter-body-${chapter.id}`} className="space-y-8 animate-fade-in text-left">
-      {/* Chapter Front Title Card */}
-      <div className="bg-[#E7E9EB] p-8 rounded-[32px] text-natural-text relative overflow-hidden border border-[#CFD2D6]">
-        {/* Subtle background decoration */}
-        <div className="absolute right-0 bottom-0 opacity-15 -mr-16 -mb-16">
-          <BookOpen className="h-64 w-64 text-[#20563D]" />
-        </div>
+      {/* Chapter Front Title Card with Integrated Illustration */}
+      <div className="bg-[#E7E9EB] p-6 md:p-8 rounded-[32px] text-natural-text relative overflow-hidden border border-[#CFD2D6] shadow-xs">
+        {/* Subtle background glow */}
+        <div className="absolute top-0 right-0 w-96 h-96 bg-[#20563D]/10 rounded-full blur-3xl pointer-events-none" />
 
-        <div className="relative z-10 space-y-3">
-          <span className="inline-block bg-[#20563D] text-white text-xs font-extrabold uppercase tracking-wide px-3.5 py-1.5 rounded-full border border-transparent">
-            Capítulo {chapter.number}
-          </span>
-          <h1 id={`chap-title-${chapter.id}`} className="text-3xl font-serif italic font-bold tracking-tight md:text-4xl leading-tight text-natural-text mt-3">
-            {chapter.title}
-          </h1>
-          {chapter.introduction && (
-            <p className="text-natural-text/80 text-sm max-w-3xl leading-relaxed mt-2.5 font-medium">
-              {chapter.introduction}
-            </p>
+        <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          {/* Text Content Column */}
+          <div className={`${chapter.imageSrc ? 'lg:col-span-7' : 'lg:col-span-12'} space-y-4`}>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="inline-block bg-[#20563D] text-white text-xs font-extrabold uppercase tracking-wider px-3.5 py-1.5 rounded-full shadow-xs">
+                Capítulo {chapter.number}
+              </span>
+              <span className="inline-flex items-center gap-1.5 bg-white/70 backdrop-blur-xs text-[#20563D] text-[11px] font-bold px-3 py-1.5 rounded-full border border-[#CFD2D6]/60">
+                <Clock className="h-3.5 w-3.5" />
+                <span>Leitura ~{readingTimeMin} min</span>
+              </span>
+              <span className="inline-block bg-white/50 text-slate-700 text-[11px] font-semibold px-3 py-1.5 rounded-full border border-[#CFD2D6]/40">
+                Diretrizes 2026
+              </span>
+            </div>
+
+            <h1 id={`chap-title-${chapter.id}`} className="text-2xl sm:text-3xl md:text-4xl font-serif italic font-bold tracking-tight leading-tight text-natural-text">
+              {chapter.title}
+            </h1>
+
+            {chapter.introduction && (
+              <p className="text-natural-text/85 text-xs sm:text-sm leading-relaxed font-medium">
+                {chapter.introduction}
+              </p>
+            )}
+          </div>
+
+          {/* Featured Illustration Column */}
+          {chapter.imageSrc && (
+            <div className="lg:col-span-5 flex flex-col items-center">
+              <div 
+                onClick={() => setIsLightboxOpen(true)}
+                className="group relative w-full aspect-video sm:aspect-16/10 rounded-2xl overflow-hidden border-2 border-white/80 shadow-md bg-white cursor-pointer hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
+              >
+                <img 
+                  src={chapter.imageSrc} 
+                  alt={chapter.title}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  loading="eager"
+                />
+                
+                {/* Hover overlay with zoom icon */}
+                <div className="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-[2px]">
+                  <div className="p-3 bg-white/90 rounded-full text-[#20563D] shadow-lg transform scale-90 group-hover:scale-100 transition-transform">
+                    <Maximize2 className="h-5 w-5" />
+                  </div>
+                </div>
+
+                <div className="absolute bottom-2 right-2 bg-black/60 backdrop-blur-md text-white text-[9px] font-bold px-2 py-0.5 rounded-md uppercase tracking-wider">
+                  Ampliar Arte
+                </div>
+              </div>
+
+              {chapter.imageCaption && (
+                <span className="text-[11px] text-slate-600 italic text-center mt-2 px-2 font-medium leading-tight">
+                  {chapter.imageCaption}
+                </span>
+              )}
+            </div>
           )}
         </div>
       </div>
+
+      {/* Lightbox Modal for Full View */}
+      {isLightboxOpen && chapter.imageSrc && (
+        <div 
+          onClick={() => setIsLightboxOpen(false)}
+          className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 sm:p-8 animate-fade-in"
+        >
+          <div 
+            onClick={(e) => e.stopPropagation()}
+            className="relative max-w-5xl w-full bg-white rounded-3xl overflow-hidden shadow-2xl border border-white/20 animate-slide-in flex flex-col max-h-[90vh]"
+          >
+            {/* Modal Header */}
+            <div className="p-4 px-6 bg-[#E7E9EB] flex items-center justify-between border-b border-[#CFD2D6]">
+              <div className="flex items-center gap-2">
+                <span className="bg-[#20563D] text-white text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-full">
+                  Capítulo {chapter.number}
+                </span>
+                <span className="text-xs font-bold text-[#212529] truncate max-w-[280px] sm:max-w-md">
+                  {chapter.title}
+                </span>
+              </div>
+              <button 
+                onClick={() => setIsLightboxOpen(false)}
+                className="p-1.5 hover:bg-black/10 rounded-full text-slate-700 transition cursor-pointer"
+                title="Fechar (ESC)"
+              >
+                <X className="h-5 w-5" />
+              </button>
+            </div>
+
+            {/* Modal Image Body */}
+            <div className="p-2 bg-slate-900 flex items-center justify-center overflow-auto max-h-[70vh]">
+              <img 
+                src={chapter.imageSrc} 
+                alt={chapter.title} 
+                className="max-h-[68vh] w-auto max-w-full object-contain rounded-xl shadow-lg"
+              />
+            </div>
+
+            {/* Modal Caption Footer */}
+            {chapter.imageCaption && (
+              <div className="p-4 px-6 bg-white text-left border-t border-[#CFD2D6]/40 flex items-center gap-3">
+                <Sparkles className="h-4 w-4 text-[#20563D] shrink-0" />
+                <p className="text-xs text-slate-700 font-semibold leading-relaxed">
+                  {chapter.imageCaption}
+                </p>
+              </div>
+            )}
+          </div>
+        </div>
+      )}
 
       {/* Specialty Interactive Sections & Diagrams */}
       <div className="grid grid-cols-1 gap-6">
