@@ -26,12 +26,12 @@ export const riskMatrix: RiskItem[] = [
 
 export const requirementsEvaluated: RequirementItem[] = allRequirementsChapter22;
 
-export const chapters18to22: ChannelContent[] = [
+export const chapters18to22: Chapter[] = [
   {
     id: "chap-18",
     number: 18,
     title: "Acolhimento aos Beneficiários no Núcleo de Cuidado Integrado",
-    introduction: "O Núcleo de Cuidado Integrado opera na Rua Apodi, nº 228, Cidade Alta, Natal/RN, gerenciando o atendimento especializado para beneficiários com classificação do CID F84 (Transtornos Globais do Desenvolvimento).",
+    introduction: "O Núcleo de Cuidado Integrado opera na Rua Apodi, nº 228, Cidade Alta, Natal/RN, gerenciando o atendimento especializado para beneficiários com classificação do CID F84 (Transtornos Globais do Desenvolvimento) e outras condições do neurodesenvolvimento.",
     illustrationType: "reception",
     imageSrc: "/illustrations/cap18.jpg",
     imageCaption: "Acolhimento aos beneficiários no Núcleo de Cuidado Integrado (Rua Apodi, nº 228).",
@@ -78,22 +78,22 @@ export const chapters18to22: ChannelContent[] = [
     id: "chap-20",
     number: 20,
     title: "Sobre a Biometria Facial",
-    introduction: "A autenticação facial facial obrigatória garante a presença física conjunta no setting clínico e previne fraudes, estruturando a prestação idônea das terapias do neurodesenvolvimento.",
+    introduction: "A autenticação biométrica facial obrigatória garante a presença física conjunta no setting clínico e previne fraudes, estruturando a prestação idônea das terapias do neurodesenvolvimento.",
     illustrationType: "biometrics",
     imageSrc: "/illustrations/cap20.jpg",
     imageCaption: "Validação biométrica facial e protocolo de biometria especial (Lei Estadual nº 12.691/2026).",
     subsections: [
       {
         id: "sub-20-1",
-        title: "Legislação e Acessibilidade (Lei Estadual nº 12.691/2026)",
+        title: "20.1 Legislação e Acessibilidade (Lei Estadual nº 12.691/2026)",
         content: [
-          "Em conformidade com as garantias de acessibilidade e leis do Rio Grande do Norte, a Unimed Natal reconhece que pessoas portadoras de autismo severo, comorbidades correlatas, Síndrome de Down ou outras neurodivergências específicas que apresentem severa hipersensibilidade sensorial ou grave sofrimento diante da exposição de captações fotográficas digitais têm assegurado o direito a vias alternativas inclusivas de verificação de frequência física manual.",
+          "Em conformidade com as garantias de acessibilidade e leis do Rio Grande do Norte, a Unimed Natal reconhece que pessoas com Transtorno do Espectro Autista severo, comorbidades correlatas, Síndrome de Down ou outras neurodivergências específicas que apresentem severa hipersensibilidade sensorial ou grave sofrimento diante da exposição de captações fotográficas digitais têm assegurado o direito a vias alternativas inclusivas de verificação de frequência física manual.",
           "Para atender de maneira humanizada estes cenários sem interrupção terapêutica, desenvolveu-se o protocolo de Biometria Especial — uma funcionalidade de flexibilização de captura e regras de triagem manual realizada mediante requerimento formal do responsável e aprovação técnica do Núcleo."
         ]
       },
       {
         id: "sub-20-2",
-        title: "20.1 Funcionamento Técnico do Processo Biométrico",
+        title: "20.2 Funcionamento Técnico do Processo Biométrico",
         content: [
           "• Check-in: No início de cada sessão assistencial de reabilitação, o profissional terapeuta localiza a guia e efetua a captura fotográfica conjunta dele e da face do menor assistido na recepção.",
           "• Check-out: Ao término efetivo das terapias, o profissional seleciona o comando 'Finalizar Sessão' no aplicativo corporativo da clínica, que aciona nova captura facial das partes interessadas para validação final do atendimento.",
@@ -101,23 +101,23 @@ export const chapters18to22: ChannelContent[] = [
         ]
       },
       {
-        id: "sub-20-5",
-        title: "20.5 Funcionalidades Avançadas: Check-Out Emergencial",
+        id: "sub-20-3",
+        title: "20.3 Funcionalidades Avançadas: Check-Out Emergencial",
         content: [
-          "Implementado na versão 1.9.0 do sistema assistencial, serve para de-escalonar pendências residuais causadas por abandonos precoces, saídas de urgência médica ou esquecimento de checkouts pelo terapeuta.",
+          "Implementado na versão 1.9.0 do sistema assistencial, serve para regularizar pendências residuais causadas por abandonos precoces, saídas de urgência médica ou esquecimento de checkouts pelo terapeuta.",
           "Ao tentar iniciar nova guia para outro paciente com o sistema indicando histórico aberto anterior, o faturador dispara o alerta:",
-          "  *\"Você tem sessão em andamento. Deseja finalizar com glosa e iniciar uma nova sessão?\"*",
+          "  \"Você tem sessão em andamento. Deseja finalizar com glosa e iniciar uma nova sessão?\"",
           "A seleção de 'Sim' opera a finalização motivada sob glosa da guia esquecida pendente e permite o início imediato do novo atendimento subsequente, garantindo proteção da dinâmica operacional e faturamento do próximo segurado."
         ]
       },
       {
-        id: "sub-20-7",
-        title: "20.7 Perguntas e Respostas (FAQ)",
+        id: "sub-20-4",
+        title: "20.4 Perguntas e Respostas (FAQ)",
         content: [
           "1. Qual a real necessidade de realizar biometria facial em crianças com necessidades especiais?",
-          "R: A autenticação biométrica facial é o método mais transparente e robusto de proteção assistencial no Brasil. Ela assegura que o atendimento de fato ocorreu de modo presencial conjunto na data e horas registradas, combatendo de modo decisivo fraudes e gerando fidedignidade de faturamento para as famílias, além de resguardar o correto uso dos recursos do plano do menor.",
+          "R: A autenticação biométrica facial é o método mais transparente e seguro de proteção assistencial no Brasil. Ela assegura que o atendimento de fato ocorreu de modo presencial conjunto na data e horas registradas, combatendo fraudes e gerando fidedignidade de faturamento para as famílias, além de resguardar o correto uso dos recursos do plano do menor.",
           "2. Se os pais recusarem o reconhecimento facial, a criança é desligada?",
-          "R: A regulação biométrica possui previsão regulamentar e contratual para fins de auditoria de terapias especiais. Os benefícios sociais são evidentes. Contudo, em casos caracterizados de sofrimento sensorial agudo ou restrições amparadas na Lei nº 12.691/2026, rotas de check manual são concedidas mediante requerimento detalhado e autorização técnica prévia.",
+          "R: A regulação biométrica possui previsão regulamentar e contratual para fins de auditoria de terapias especiais. Contudo, em casos caracterizados de sofrimento sensorial agudo ou restrições amparadas na Lei nº 12.691/2026, rotas de verificação manual são concedidas mediante requerimento detalhado e autorização técnica prévia.",
           "3. Como serão tratados os dados biométricos recolhidos? Haverá compartilhamento?",
           "R: O processamento de dados biométricos obedece integralmente as normas federais e critérios de segurança previstos na LGPD. As fotografias captadas são inteiramente criptografadas na origem técnica do aplicativo e sob canais bloqueados e restritos. O uso é para a finalidade única e exclusiva de faturamento idôneo, controle assistencial e regulação de fraudes, sob severos termos de compliance e segurança."
         ]
@@ -135,9 +135,9 @@ export const chapters18to22: ChannelContent[] = [
     subsections: [
       {
         id: "sub-21-1",
-        title: "21. Gestão de Riscos Operacionais em Clínicas",
+        title: "21.1 Gestão de Riscos Operacionais em Clínicas",
         content: [
-          "Todo prestador especializado, credenciado ou sob vias judiciais, deve estabelecer no âmbito de suas responsabilidades administrativas uma planilha operacional estruturada para atenuar as fraturas de fluxos, garantindo perenidade clínica."
+          "Todo prestador especializado, credenciado ou sob vias judiciais, deve estabelecer no âmbito de suas responsabilidades administrativas uma planilha operacional estruturada para atenuar as falhas de fluxos, garantindo a perenidade clínica e a segurança assistencial."
         ]
       }
     ]
@@ -161,20 +161,3 @@ export const chapters18to22: ChannelContent[] = [
     ]
   }
 ];
-
-interface ChannelContent {
-  id: string;
-  number: number;
-  title: string;
-  introduction: string;
-  illustrationType: string;
-  imageSrc?: string;
-  imageCaption?: string;
-  subsections: {
-    id: string;
-    title: string;
-    content: string[];
-    bullets?: string[];
-  }[];
-}
-
