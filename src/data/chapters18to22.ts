@@ -1,4 +1,5 @@
 import { Chapter, RiskItem, RequirementItem } from '../types';
+import { allRequirementsChapter22 } from './allRequirementsChapter22';
 
 export const riskMatrix: RiskItem[] = [
   {
@@ -23,115 +24,7 @@ export const riskMatrix: RiskItem[] = [
   }
 ];
 
-export const requirementsEvaluated: RequirementItem[] = [
-  {
-    title: "Canais de comunicação acessíveis para pessoas neurodivergentes?",
-    importance: "A clínica deve promover uma comunicação acessível, acolhedora e eficiente, favorecendo a escuta ativa, o suporte contínuo e o fortalecimento do vínculo.",
-    evidence: [
-      "Canais de atendimento divulgados (telefone, WhatsApp, e-mail, redes sociais);",
-      "Protocolos internos de comunicação com familiares;",
-      "Materiais informativos com linguagem acessível organizados;",
-      "Recursos de comunicação alternativa ou adaptada;",
-      "Identificação visual padronizada da clínica;",
-      "Uso de crachás ou uniformes de identificação pelos colaboradores;"
-    ]
-  },
-  {
-    title: "Acompanhamento da satisfação e gestão das manifestações?",
-    importance: "O monitoramento contínuo contribui para a melhoria dos serviços prestados e para apoiar a tomada de decisão da gestão.",
-    evidence: [
-      "Pesquisas de satisfação aplicadas;",
-      "Formulários físicos ou digitais de sugestões/reclamações;",
-      "Relatórios de indicadores de tratamento das manifestações;",
-      "Atas de reunião de equipe discutindo melhorias alcançadas."
-    ]
-  },
-  {
-    title: "Comunicação clara e adaptada, incluindo recursos alternativos?",
-    importance: "Garante o acolhimento seguro. No TEA, adaptar a abordagem e usar comunicação visual/alternativa diminui barreiras de compreensão e ansiedade.",
-    evidence: [
-      "Materiais visuais de apoio (PECS, pranchas, pictogramas, rotinas visuais);",
-      "Treinamentos da equipe sobre o manejo de pacientes com TEA;",
-      "Anotações de estratégias de comunicação personalizadas em prontuário."
-    ]
-  },
-  {
-    title: "Fluxo institucional de notificação de violência ou violação de direitos (ECA)?",
-    importance: "Fundamental para garantir a segurança integral do menor de idade e assegurar a rápida rede de proteção (Conselho Tutelar, Ministério Público, etc.).",
-    evidence: [
-      "Formulários padronizados de notificação interna;",
-      "POP (Procedimento Operacional Padrão) para notificação de suspeitas;",
-      "Registros (anonimizados) de encaminhamentos realizados ao Conselho Tutelar;"
-    ]
-  },
-  {
-    title: "Processo estruturado de acolhimento pós-diagnóstico?",
-    importance: "O momento do diagnóstico das famílias é permeado por dúvidas e angústias. Oferecer suporte e caminhos estruturados previne o abandono do tratamento.",
-    evidence: [
-      "POP do fluxo de acolhimento familiar pós-diagnóstico;",
-      "Cartilhas e folhetos educativos direcionados ao treinamento de pais;",
-      "Agendas de grupos de apoio, rodas de conversa e registros de participação."
-    ]
-  },
-  {
-    title: "Processo estruturado para monitoramento da assiduidade e faltas?",
-    importance: "A consistência nos atendimentos multiprofissionais dita os desfechos práticos do paciente. O monitoramento previne a evasão e perda das metas.",
-    evidence: [
-      "Termo de compromisso e assiduidade assinado pela família;",
-      "Controle ativo de faltas em planilhas ou plataformas digitais;",
-      "Registros de tentativas de contato em caso de faltas consecutivas;"
-    ]
-  },
-  {
-    title: "Processo estruturado para comunicação de incidentes aos responsáveis?",
-    importance: "Promove máxima transparência, segurança clínica e responsabilidade ética e jurídica frente à gestão de riscos no setting.",
-    evidence: [
-      "POP de notificação e regulação de eventos e incidentes clínicos;",
-      "Formulário ou ficha de notificação de eventos adversos assinada."
-    ]
-  },
-  {
-    title: "Disponibilidade de rede Wi-Fi visível para pacientes e acompanhantes?",
-    importance: "Proporciona conforto básico de acolhimento aos pais nos períodos em que aguardam o checkout do menor na recepção.",
-    evidence: [
-      "Informações visíveis com dados de login (rede e senha) na recepção da clínica."
-    ]
-  },
-  {
-    title: "Conformidade e aplicação da LGPD na segurança dos dados?",
-    importance: "Protege o sigilo legal e ético das informações sensíveis dos menores neurodivergentes de vazamentos negligentes.",
-    evidence: [
-      "Política de privacidade institucionalizada;",
-      "Termos de Consentimento (TCLE) assinados pelos representantes legais da criança;",
-      "POP de armazenamento físico/backup digital dos históricos assistenciais;",
-      "Acesso aos computadores bloqueados por logins e credenciais individuais."
-    ]
-  },
-  {
-    title: "Salas de atendimento com isolamento acústico adequado?",
-    importance: "Evita estressores auditivos desnecessários ao menor e previne desvios de atenção durante as intervenções práticas.",
-    evidence: [
-      "Divisórias espessas, forros e vedações de portas auditivas verificados in loco.",
-      "Garantia de conversas confidenciais não audíveis do lado de fora dos consultórios."
-    ]
-  },
-  {
-    title: "A clínica disponibiliza banheiros adequados de apoio em acidentes?",
-    importance: "Em tratamentos de crianças e neurodivergentes, acidentes higiênicos (como eliminação involuntária de fezes ou urina) exigem suporte higiênico rápido.",
-    evidence: [
-      "Banheiros e vestiários limpos e adaptados infantis;",
-      "Fraldário equipado de uso livre e chuveiro técnico assistencial emergencial."
-    ]
-  },
-  {
-    title: "Dispõe de ambientes e recursos que facilitem a autorregulação do menor?",
-    importance: "Fornece refúgios calmos integrados para o de-escalonamento sensorial sem uso de forças coercitivas em episódios dramáticos.",
-    evidence: [
-      "Cantos calmos ou salas de descompressão equipados com brinquedos calmantes.",
-      "Luzes com potenciômetro dimerizável e abafadores acústicos."
-    ]
-  }
-];
+export const requirementsEvaluated: RequirementItem[] = allRequirementsChapter22;
 
 export const chapters18to22: ChannelContent[] = [
   {
@@ -147,7 +40,7 @@ export const chapters18to22: ChannelContent[] = [
         id: "sub-18-1",
         title: "18.1 Fluxo de Atendimento em Três Modalidades",
         content: [
-          "O fluxo operacional assistencial do Núcleo apoia-se em três pilares funcionais:"
+          "O fluxo operacional assistencial do Núcleo apoia-se em três modalidades principais:"
         ],
         bullets: [
           "Novos Entrantes: Inicia-se na entrega de laudos técnicos de base. A equipe agenda avaliação global onde efetua escuta qualificada dos pais, anamnese pediátrica detalhada e observação diagnóstica do desenvolvimento pela equipe multiprofissional. Conclui com parecer técnico e encaminhamento da guia.",
@@ -195,7 +88,7 @@ export const chapters18to22: ChannelContent[] = [
         title: "Legislação e Acessibilidade (Lei Estadual nº 12.691/2026)",
         content: [
           "Em conformidade com as garantias de acessibilidade e leis do Rio Grande do Norte, a Unimed Natal reconhece que pessoas portadoras de autismo severo, comorbidades correlatas, Síndrome de Down ou outras neurodivergências específicas que apresentem severa hipersensibilidade sensorial ou grave sofrimento diante da exposição de captações fotográficas digitais têm assegurado o direito a vias alternativas inclusivas de verificação de frequência física manual.",
-          "Para atender de maneira humanizada estes cenários sem interrupção terapêutica, desenvolveu-se o protocolo de **Biometria Especial** — uma funcionalidade de flexibilização de captura e regras de triagem manual realizada mediante requerimento formal do responsável e aprovação técnica do Núcleo."
+          "Para atender de maneira humanizada estes cenários sem interrupção terapêutica, desenvolveu-se o protocolo de Biometria Especial — uma funcionalidade de flexibilização de captura e regras de triagem manual realizada mediante requerimento formal do responsável e aprovação técnica do Núcleo."
         ]
       },
       {
@@ -253,16 +146,16 @@ export const chapters18to22: ChannelContent[] = [
     id: "chap-22",
     number: 22,
     title: "Requisitos Avaliados na Visita de Qualificação do Prestador",
-    introduction: "Regulamenta os parâmetros qualitativos vistoriados presencialmente pelas equipes da auditoria especializada de acordo com o Artigo 51 da RDC nº 63/2011 da ANVISA.",
+    introduction: "Regulamenta os parâmetros qualitativos vistoriados presencialmente pelas equipes da auditoria especializada de acordo com o Artigo 51 da RDC nº 63/2011 da ANVISA e as 68 diretrizes de conformidade técnico-assistencial.",
     illustrationType: "checklist",
     imageSrc: "/illustrations/cap22.jpg",
     imageCaption: "Checklist de vistoria presencial de qualificação técnico-assistencial ANVISA.",
     subsections: [
       {
         id: "sub-22-1",
-        title: "Garantia de Boas Práticas e Organização Documental",
+        title: "22.1 Garantia de Boas Práticas e Organização Documental (68 Requisitos)",
         content: [
-          "As auditorias presenciais buscam chancelar se o prestador credenciado possui fluxos organizados, planos de treinamento, segurança predial e rotinas escritas, promovendo qualificação da assistência."
+          "As visitas de qualificação técnica in loco estruturam-se em 68 requisitos fundamentais que avaliam desde a acessibilidade comunicacional, segurança do paciente e ambiência sensorial, até a conformidade documental, capacitação das equipes multiprofissionais e avaliação de desfechos clínicos baseados em evidências."
         ]
       }
     ]
@@ -284,3 +177,4 @@ interface ChannelContent {
     bullets?: string[];
   }[];
 }
+

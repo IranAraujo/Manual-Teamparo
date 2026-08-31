@@ -100,3 +100,16 @@ export const anexo3Schema = {
     { label: "Profissional de Referência", name: "profissionalRef" }
   ]
 };
+
+export const anexo4Schema = {
+  title: "ANEXO 4 - TERMO DE CONFIDENCIALIDADE E SIGILO PROFISSIONAL",
+  subtitle: "Termo de Compromisso de Confidencialidade e Proteção de Dados (LGPD)",
+  disclaimer: "Em cumprimento à Lei Geral de Proteção de Dados Pessoais (LGPD - Lei nº 13.709/2018) e às normas éticas dos respectivos Conselhos Profissionais de Saúde, este termo formaliza a obrigação de sigilo irrestrito quanto a todas as informações e dados sensíveis de pacientes e beneficiários.",
+  clauses: [
+    "O profissional e/ou colaborador compromete-se a manter em absoluto sigilo todas as informações clínicas, prontuários, dados cadastrais, laudos, relatórios e imagens obtidas no exercício de suas atividades assistenciais ou administrativas;",
+    "É expressamente vedada a divulgação, compartilhamento, reprodução ou exposição de dados, fotos ou vídeos de pacientes em redes sociais, aplicativos de mensagens pessoais ou qualquer outro meio público ou privado sem autorização expressa e formal dos responsáveis legais e da instituição;",
+    "O acesso aos prontuários e registros eletrônicos deve ser restrito estritamente aos casos em acompanhamento direto sob sua responsabilidade técnica;",
+    "A inobservância dos preceitos de sigilo e confidencialidade sujeitará o infrator às sanções disciplinares, cíveis e penais cabíveis, além de denúncia aos respectivos órgãos e conselhos de classe profissional."
+  ]
+};
+

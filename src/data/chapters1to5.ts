@@ -10,6 +10,7 @@ export const directorateAndCredits = {
     { role: "Superintendente de Provimentos de Saúde", name: "Dr. José Gurgel" },
     { role: "Assessora Médica de Terapias Especializadas para Neurodivergentes", name: "Dra. Camila Costa" },
     { role: "Gerência de Regulação", name: "Dra. Fátima Pontes" },
+    { role: "Assessora Médica de Terapias Especializadas para Neurodivergentes", name: "Dra. Iris Dheomar Silva De Lima" },
     { role: "Gerência do Núcleo de Terapias Especializadas para Neurodivergentes", name: "Herbert Alves" },
     { role: "Gerência Técnica em Terapias Especializadas | Recursos Próprios", name: "Angélica Medeiros" }
   ],
@@ -317,12 +318,17 @@ export const chapters1to5: Chapter[] = [
       },
       {
         id: "sub-4-13",
-        title: "4.13 Sobre o Preenchimento do Formulário de Auditoria Qualitativa",
+        title: "4.13 Sobre o Checklist Clínico-funcional e o Formulário de Auditoria Qualitativa – Acompanhamento Terapêutico Semestral",
         content: [
-          "Com o Programa TEAmparo, implementaram-se dois acompanhamentos semestrais fundamentais no processo assistencial:",
-          "• Checklist de Desfecho Clínico-Funcional: Aplicado presencialmente, avalia verbalmente e por observação os marcos de desenvolvimento nas áreas de comunicação, cognição, comportamento, motricidade e independência técnica de forma consolidada de acordo com as referências.",
-          "• Formulário de Auditoria Qualitativa para Acompanhamento Terapêutico Semestral: Reúne o planejamento e dados diagnósticos, servindo para embasar a justificativa clínica de extensão ou ajuste de tratamentos.",
-          "• Parâmetro de Supervisão (CASP 2024): Recomenda-se entre 1 (uma) e 2 (duas) horas de supervisão técnica direta/indireta para cada 10 horas de intervenções do AT aplicador, correspondendo a um patamar entre 10% e 20% do volume do plano."
+          "Com o Programa TEAmparo, identificou-se a necessidade de reestruturar a metodologia utilizada pela auditoria concorrente, que até então estava predominantemente centrada na análise documental dos processos assistenciais. As primeiras rodas de conversa realizadas com familiares de beneficiários evidenciaram a importância de ampliar o escopo da auditoria, incorporando não apenas a conformidade dos registros assistenciais, mas também a percepção das famílias e a avaliação dos resultados efetivamente alcançados pelas intervenções terapêuticas.",
+          "A partir dessa demanda, foi desenvolvido um novo modelo de auditoria in loco, fundamentado na avaliação da efetividade assistencial e dos desfechos clínicos-funcionais dos beneficiários. Como resultado desse processo, foram criados dois instrumentos complementares: o Checklist Clínico-funcional e o Formulário de Auditoria Qualitativa para Acompanhamento Terapêutico Semestral.",
+          "O Checklist Clínico-Funcional foi desenvolvido como uma ferramenta estratégica para o monitoramento contínuo dos resultados assistenciais em terapias especializadas. Sua construção fundamenta-se nos princípios do desenvolvimento infantil e nos marcos do desenvolvimento amplamente validados pela literatura científica, contemplando domínios essenciais como comunicação, interação social, cognição, motricidade, comportamento adaptativo e autonomia.",
+          "O instrumento é aplicado durante a auditoria in loco e preenchido pelos auditores a partir das informações fornecidas pelos familiares ou responsáveis pelo beneficiário, reconhecendo a família como protagonista no acompanhamento do desenvolvimento e das mudanças observadas em seu cotidiano.",
+          "Complementando essa avaliação, o Formulário de Auditoria Qualitativa para Acompanhamento Terapêutico Semestral (anexo 2) foi concebido como um instrumento de consolidação das informações clínicas e assistenciais necessárias à análise da pertinência e da continuidade do cuidado.",
+          "O formulário reúne dados referentes ao diagnóstico, nível de suporte ou complexidade, agenda terapêutica, evolução clínica, plano terapêutico e identificação do profissional responsável, possibilitando uma visão ampliada do contexto assistencial do beneficiário.",
+          "Orientações sobre o preenchimento do Formulário de Auditoria Qualitativa:",
+          "• Parecer – Evolução Clínica do Paciente: Este campo deverá apresentar uma síntese técnica da evolução observada durante o período. A descrição deve contemplar, sempre que possível: evolução funcional, habilidades desenvolvidas, objetivos alcançados, dificuldades persistentes, barreiras identificadas, adesão familiar, comportamento durante as sessões. Evitar descrições genéricas como: 'Paciente evoluindo.', 'Continua em tratamento.', 'Conduta Mantida.' A evolução deverá ser baseada em evidências clínicas e registros assistenciais.",
+          "• Plano Terapêutico do Paciente: Descrever o plano terapêutico vigente contendo: objetivos gerais, objetivos específicos, habilidades que estão sendo trabalhadas, estratégias terapêuticas utilizadas, critérios de evolução, metas previstas para o próximo período de acompanhamento."
         ]
       }
     ]
@@ -331,7 +337,7 @@ export const chapters1to5: Chapter[] = [
     id: "chap-5",
     number: 5,
     title: "Diretrizes Técnicas",
-    introduction: "As diretrizes técnicas orientam o exercício científico, ético e legal da assistência multidisciplinar, determinando critérios para registros clínicos, segurança na estrutura física e recursos obrigatórios para o tratamento de neurodivergentes.",
+    introduction: "As Diretrizes e Normas técnicas deste Manual são fundamentadas em diretrizes científicas atualizadas, legislações vigentes, resoluções dos respectivos conselhos profissionais, literatura especializada e princípios éticos que regem a prática das terapias especializadas voltadas às pessoas neurodivergentes.",
     illustrationType: "technical",
     imageSrc: "/illustrations/cap5.jpg",
     imageCaption: "Sala especializada de Terapia Ocupacional e Integração Sensorial com infraestrutura de segurança.",
@@ -340,100 +346,147 @@ export const chapters1to5: Chapter[] = [
         id: "sub-5-1",
         title: "5.1 Do Prontuário em Saúde",
         content: [
-          "Todo prontuário deve ser um registro contínuo, cronológico e fidedigno da assistência. Todas as reavaliações funcionais, evoluções diárias e planos de tratamento devem ser atualizados obrigatoriamente a cada 6 (seis) meses.",
-          "• Prazos de Guarda dos Registros (CFM nº 1.821/2007 e Lei nº 13.787/2018): Prontuários físicos devem ser guardados por no mínimo 20 anos a contar do último atendimento. Prontuários eletrônicos digitais têm guarda de caráter PERMANENTE."
+          "O prontuário de saúde constitui documento técnico-assistencial essencial, destinado ao registro sistemático, contínuo, cronológico e integrado das informações clínicas, terapêuticas e assistenciais relacionadas ao cuidado do beneficiário ao longo de sua trajetória de acompanhamento.",
+          "No contexto do acompanhamento de pessoas neurodivergentes, o prontuário deve contemplar informações atualizadas e funcionalmente relevantes, incluindo anamnese, avaliações iniciais e periódicas, diagnósticos e/ou hipóteses diagnósticas, plano terapêutico individualizado, evoluções terapêuticas, registros das intervenções executadas, supervisões clínicas, indicadores de desempenho, relatórios de reavaliação funcional e demais documentos pertinentes ao acompanhamento multiprofissional, com o devido respaldo ético dos Conselhos de Classe.",
+          "Todos os registros em prontuário devem conter a identificação do profissional responsável, incluindo nome completo, categoria profissional, número de inscrição no respectivo conselho de classe, data e horário do registro, assegurando autoria, responsabilização técnica e rastreabilidade das informações assistenciais.",
+          "Destaca-se que, para fins de acompanhamento assistencial, monitoramento clínico e conformidade técnico-regulatória, a operadora de saúde estabelece que as reavaliações funcionais, os planos terapêuticos individualizados e seus respectivos relatórios sejam atualizados em periodicidade de até 06 (seis) meses, conforme indicação clínica e necessidade assistencial identificada pela equipe responsável.",
+          "Sobre o período de guarda dos registros realizados nos prontuários:",
+          "• Resolução CFM nº 1.821/2007: Estabelece o prazo mínimo de guarda de 20 anos para prontuários físicos em papel (contados do último registro) e guarda permanente para prontuários digitalizados/eletrônicos.",
+          "• Como diretriz institucional, a guarda dos prontuários físicos e eletrônicos deverá respeitar o prazo mínimo de 20 (vinte) anos contados do último registro assistencial, observando-se requisitos de sigilo, rastreabilidade, integridade da informação e segurança dos dados armazenados."
         ]
       },
       {
         id: "sub-5-2",
         title: "5.2 Da Anamnese e Avaliação Inicial",
         content: [
-          "• Deve ser conduzida por equipe multiprofissional. O prontuário da anamnese deve estar finalizado, assinado e disponível em até 10 dias úteis após as primeiras sessões de avaliação do paciente."
+          "A anamnese constitui um dos pilares mais importantes do processo avaliativo e assistencial, especialmente em condições do neurodesenvolvimento, pois é um instrumento que não se limita à coleta de informações descritivas, mas representa a construção inicial do raciocínio clínico.",
+          "A avaliação inicial possibilita uma análise global das dimensões biológicas, funcionais, cognitivas, emocionais, comportamentais e sociais, respeitando a singularidade do beneficiário. A partir dos dados coletados, é possível estabelecer metas terapêuticas individualizadas, funcionais e mensuráveis.",
+          "Recomenda-se que o prestador realize a anamnese multiprofissional sempre que um novo paciente inicie tratamento na clínica como um passo inicial. Para fins de documentação, esse registro da anamnese deve estar finalizado e disponível para avaliação da auditoria em no máximo 10 (dez) dias úteis após o início das sessões do beneficiário na clínica."
         ]
       },
       {
         id: "sub-5-3",
         title: "5.3 Plano Terapêutico Individualizado (PTI)",
         content: [
-          "• Vedado uso de modelos de textos replicados, genéricos ou colados. O PTI deve ser estritamente individual.",
-          "• O PTI completo deve estar pronto e assinado em até 15 dias úteis do início do acompanhamento clínico do paciente.",
-          "• Em terapias comportamentais (ABA/Denver), deve especificar detalhadamente os repertórios prévios, déficits primários, habilidades-alvo, critérios específicos de aquisição das metas, cronograma pedagógico escolar integrado e o plano de horas de supervisão.",
-          "• A ciência por escrito e assinatura de concordância da família quanto ao PTI atualizado é um requisito de auditoria obrigatório."
+          "Partindo-se de uma anamnese e avaliação bem estruturadas, há sustentação para a elaboração do Plano Terapêutico Individualizado (PTI), instrumento fundamental para garantir objetivos terapêuticos coerentes, mensuráveis e alinhados às reais necessidades do beneficiário e de sua família.",
+          "O PTI deve ser elaborado de forma individualizada, não sendo recomendada a utilização de modelos genéricos ou reproduzidos integralmente entre pacientes.",
+          "Recomenda-se que o prestador realize o Plano Terapêutico Individualizado logo após a avaliação multiprofissional inicial. Para fins de documentação e acompanhamento assistencial, o PTI deve estar finalizado e disponível para análise da auditoria em até 15 (quinze) dias úteis após o início dos atendimentos do beneficiário na clínica.",
+          "O documento deve conter, no mínimo: a descrição das demandas identificadas na avaliação, os objetivos terapêuticos gerais e específicos, as metas a serem alcançadas, os indicadores de acompanhamento da evolução, as estratégias de intervenção propostas, a frequência dos atendimentos e os profissionais responsáveis pela execução e supervisão do plano terapêutico.",
+          "Nos casos de intervenções baseadas em ABA e no Modelo Denver, o PTI deverá contemplar também a descrição dos repertórios avaliados, déficits e habilidades-alvo identificados, objetivos terapêuticos mensuráveis, critérios de aquisição e domínio das habilidades, currículo de ensino, programas de intervenção, indicadores de desempenho, estratégias terapêuticas utilizadas, métricas de acompanhamento da evolução clínica e funcional, bem como o planejamento de supervisões técnicas e orientações parentais.",
+          "O PTI deverá ser reavaliado e atualizado, no mínimo, a cada 6 (seis) meses ou em prazo inferior, sempre que houver mudanças significativas. A ciência da família quanto ao plano terapêutico e suas atualizações deve estar devidamente registrada em prontuário."
         ]
       },
       {
         id: "sub-5-4",
-        title: "5.4 Sobre o Registro das Evoluções no Prontuário",
+        title: "5.4 Sobre o Registro das Evoluções em Prontuário",
         content: [
-          "A evolução diária é de registro compulsório e deve obrigatoriamente seguir a seguinte estrutura de 6 tópicos técnicos:"
+          "A evolução terapêutica constitui registro técnico-assistencial obrigatório e deve refletir, de forma clara, objetiva e cronológica, a prestação do cuidado ao beneficiário, garantindo rastreabilidade clínica, continuidade assistencial e conformidade com as normas éticas e regulamentares dos respectivos conselhos profissionais.",
+          "Devem constar, minimamente, os seguintes elementos:"
         ],
         bullets: [
-          "1. Identificação do Atendimento: Data, horários de início e fim, profissionais responsáveis identificados, local e tempo real e efetivo da sessão.",
-          "2. Descrição Objetiva da Intervenção: Detalhamento das atividades aplicadas, técnicas empregadas com base no PTI e adaptações curriculares.",
-          "3. Resposta do Beneficiário: Engajamento social, atenção conjunta, resposta adaptativa, tolerância comportamental, respostas a estímulos e cooperatividade.",
-          "4. Desempenho Funcional: Indicadores observáveis de habilidades obtidas, generalização e comportamentos novos retidos.",
-          "5. Intercorrências: Registros de picos de estresse, desorganização sensorial, eventos médicos, recusas extremas ou crises com descalonamento.",
-          "6. Registro de Orientações: Diretrizes e recomendações fornecidas aos pais por escrito para manejo diário e manutenção das metas no lar."
+          "1. Identificação do atendimento: Data e horário da sessão; Profissional responsável (nome, categoria profissional, número do registro de classe, uso de carimbo); Local de realização (clínica, domiciliar, escolar); Duração da sessão (tempo efetivo de intervenção).",
+          "2. Descrição objetiva da intervenção realizada: Atividades terapêuticas executadas na sessão; Recursos/materiais utilizados; Técnicas ou abordagens utilizadas; Estratégias específicas aplicadas conforme o PTI; Adaptações realizadas; Participação do beneficiário.",
+          "3. Resposta do beneficiário à intervenção: Desempenho durante a sessão (atenção, engajamento, tolerância); Respostas comportamentais observadas (adequadas e/ou disfuncionais); Reações emocionais e sensoriais relevantes; Grau de adesão; Necessidade de mediação ou suporte adicional.",
+          "4. Desempenho funcional na sessão: Indicadores observáveis de aprendizagem; Aquisição, manutenção ou generalização de habilidades; Evolução em relação a sessões anteriores; Evidências de progresso ou estagnação funcional.",
+          "5. Intercorrências e fatores influenciadores: Eventos comportamentais relevantes; Fatores ambientais que impactaram o atendimento; Ausências de resposta, desorganização comportamental ou crises; Condições clínicas ou contextuais que interferiram na sessão.",
+          "6. Registro de orientações: Orientações fornecidas à família; Estratégias para continuidade domiciliar ou escolar; Recomendações de manejo comportamental."
         ]
       },
       {
         id: "sub-5-5",
-        title: "5.5 Elementos Técnico-Assistenciais nas Intervenções Comportamentais Intensivas",
+        title: "5.5 Elementos Técnico-Assistenciais e Evidências de Qualidade nas Intervenções Comportamentais Intensivas",
         content: [
-          "A documentação deve demonstrar a coleta diária de dados, métricas e gráficos de progresso. Gráficos isolados sem análise e carimbo técnico do terapeuta responsável não são válidos para faturamento.",
-          "• Supervisor Clínico (ABPMC): Direção técnico-científica, condução de avaliações clínicas, design de procedimentos de contingência, treinamento e monitoramento do cumprimento das metas pelo aplicador.",
-          "• Coordenador Clínico: Gestor operacional, responsável pela compilação de dados, monitoramento, interface direta com famílias e mediação escolar.",
-          "• Aplicador ou Assistente Terapêutico (AT): Executa os programas de ensino direto recomendados na supervisão. Não tem competência nem autonomia clínica técnica para alterar objetivos, avaliar comportamento de forma isolada, ou prescrever treinos. Atividades de suporte à higiene e autocuidado (AVD) somente se previstas formalmente como metas pedagógicas de autonomia no PTI."
+          "O registro sistemático de variáveis observáveis e mensuráveis constitui um dos principais indicadores da qualidade das intervenções comportamentais. Os dados coletados devem estar diretamente relacionados aos objetivos estabelecidos no PTI e ao currículo de ensino vigente.",
+          "A documentação assistencial deve evidenciar a coleta diária dos programas aplicados, indicadores e gráficos evolutivos. A apresentação isolada de gráficos ou indicadores não é suficiente; devem estar acompanhados de análise clínica qualificada.",
+          "Supervisão Clínica e Validação Técnico-Assistencial: Conforme as diretrizes da CASP (2024), recomenda-se, como parâmetro geral, entre uma e duas horas de supervisão para cada dez horas de intervenção direta (10% a 20% da carga horária assistencial). Compete ao Supervisor estabelecer e revisar objetivos, conduzir avaliações comportamentais, desenvolver procedimentos individualizados, treinar e avaliar familiares e profissionais, e monitorar a integridade das intervenções.",
+          "Coordenação Clínica: Atua no monitoramento operacional do caso, na comunicação com a família e na integração das ações nos diferentes ambientes.",
+          "Aplicador ou Assistente Terapêutico (AT): Executa os programas de ensino sob supervisão contínua. Conforme a ABPMC, não possui autonomia para realizar avaliações, elaborar planos terapêuticos ou tomar decisões clínicas de forma independente. Exerce função exclusivamente técnico-assistencial, não se caracterizando como cuidador, acompanhante social ou empregado doméstico. Atividades de AVDs somente quando previstas no PTI como objetivos de ensino de autonomia."
         ]
       },
       {
         id: "sub-5-6",
-        title: "5.6 Sobre o Monitoramento do Cuidado e Reavaliações Periódicas",
+        title: "5.6 Sobre o Monitoramento do Cuidado e as Reavaliações Periódicas",
         content: [
-          "Devem ser conduzidas em intervalos padronizados de 3 a 6 meses. Servem de base regulatória para justificar a manutenção das terapias junto à auditoria, ou para fundamentar transições de alta com racionalidade clínica."
+          "Os dados da avaliação inicial funcionam como linha de base para comparar resultados, justificar ajustes e demonstrar efetividade clínica.",
+          "Recomenda-se que o prestador realize reavaliações periódicas no mínimo de 3 a 6 meses ou sempre que julgar necessário, a fim de ajustar o plano terapêutico individualizado com as prioridades elencadas conjuntamente com a equipe de terapeutas e família, sempre também pontuando sobre a gestão das expectativas.",
+          "A reavaliação contínua fortalece a segurança do paciente, assegurando que as condutas adotadas permaneçam adequadas ao seu estado atual e fornecendo evidências documentais da necessidade de continuidade, ampliação, redução ou alta terapêutica."
         ]
       },
       {
         id: "sub-5-7",
-        title: "5.7 Segurança do Paciente e Critérios para Ambientes Terapêuticos",
+        title: "5.7 Da Segurança do Paciente",
         content: [
-          "Conformidade estrita com as resoluções RDC nº 50/2002 e RDC nº 63/2011 da ANVISA. Pilares arquitetônicos e sensoriais obrigatórios:"
+          "O serviço de saúde deve estabelecer estratégias e ações voltadas para Segurança do Paciente, tais como:"
         ],
         bullets: [
-          "Conforto Acústico: Isolamento acústico de portas, portas acústicas e painéis para anulação de ecos, ruídos de corredor e interferências;",
-          "Previsibilidade Espacial e Setorização: Fluxos lineares bem definidos, separação clara das salas por especialidade e redução de distrações visuais;",
-          "Espaços de Autorregulação: Áreas e cantos calmos dedicados à regulação comportamental e amortecimento tátil e sensorial em crises;",
-          "Espaço de Espera e Recepção: Climatizado, mobiliário adequado infantil e adulto, livre de aglomerações e higienizado;",
-          "Instalações Sanitárias: Banheiros infantis dimensionados para a faixa etária adaptada e banheiros PCDs em conformidade com a NBR 9050."
+          "Identificação correta do beneficiário em todos os atendimentos;",
+          "Segurança física dos ambientes terapêuticos;",
+          "Controle de riscos ambientais e prevenção de acidentes;",
+          "Adequação de mobiliários, brinquedos e recursos terapêuticos;",
+          "Plano de gerenciamento de riscos assistenciais;",
+          "Protocolos para manejo de crises comportamentais e intercorrências;",
+          "Capacitação da equipe em segurança, primeiros socorros e manejo seguro;",
+          "Comunicação efetiva entre profissionais, famílias e rede de cuidado;",
+          "Registro adequado e rastreabilidade das informações em prontuário;",
+          "Proteção da privacidade, confidencialidade e ética assistencial;",
+          "Notificação, análise e monitoramento de incidentes e eventos adversos;",
+          "Acessibilidade e adequação sensorial dos ambientes;",
+          "Continuidade e coordenação do cuidado interdisciplinar."
         ]
       },
       {
-        id: "sub-5-10",
-        title: "5.10 Recursos Terapêuticos e Equipamentos por Especialidade",
+        id: "sub-5-8",
+        title: "5.8 Critérios Fundamentais para Ambientes Terapêuticos",
         content: [
-          "A. Salas de Competências (Cognitivo/Socioemocional): Materiais lúdicos, brinquedos educativos e tatame de espessura de no mínimo 1 cm.",
-          "B. Salas de Fisioterapia e Psicomotricidade: Barras paralelas para marcha, escadas terapêuticas adaptadas, bolas suíças Bobath, tatames contínuos de alta densidade (mínimo de 3,0 cm de espessura), pranchas e discos de equilíbrio dinâmico, esteiras ergonômicas, mini cama elástica de reabilitação e espelhos grandes.",
-          "C. Salas de T.O. com Integração Sensorial: Área física livre entre 20m² e 30m² para acomodação segura de no máximo 2 terapeutas e seus pacientes em atendimento simultâneo. Pé direito mínimo de 2,80m livre para segurança dos balanços e suspensões.",
-          "  - Piso do ginásio totalmente revestido de tatames antiderrapantes firmes de no mínimo 30 mm (3 cm); colchonetes técnicos de sobreposição de 3 cm de espessura em áreas de impacto se o piso original for fino.",
-          "  - Estrutura de Suspensão: Trilhos e pontos de ancoragem fixados na laje de teto com mosquetões de alta resistência e conexões giratórias de 360º. PROIBIDO USO DE CORRENTES METÁLICAS EXPOSTAS (risco de fraturas, desgaste de metal e impacto cefálico).",
-          "  - Equipamentos suspensos mínimos: No mínimo três tipos de balanço instalados (plataformas suspensas, redes de lycra, pneu, tubão rígido ou balanço tipo swing), devendo ter afastamento de no mínimo 1 metro de qualquer obstáculo físico (paredes, quinas).",
-          "  - Equipamentos de solo: Almofadões técnicos, túneis flexíveis, barreiras, cordas e pranchas com peso.",
-          "D. Gaiola de Habilidades para Métodos PediaSuit / TheraSuit: Exige sala ampla climatizada, piso emborrachado isolado e equipamentos especializados listados abaixo."
+          "Conforme as diretrizes da NBR 9050, RDC nº 50/2002 e RDC nº 63/2011 da ANVISA e Lei Brasileira de Inclusão (Lei nº 13.146/2015), os serviços devem atender aos seguintes critérios estruturais e de ambiência:"
+        ],
+        bullets: [
+          "Conforto Acústico: Espaços planejados para minimizar ruídos excessivos e sons inesperados, favorecendo a regulação sensorial.",
+          "Organização e Previsibilidade Espacial: Disposição física seguindo lógica clara e consistente dos fluxos de circulação e rotinas.",
+          "Espaços de Autorregulação: Áreas destinadas à recuperação emocional e sensorial para momentos de pausa em situações de sobrecarga ou crise.",
+          "Setorização Funcional: Ambientes distribuídos para delimitar claramente as diferentes atividades terapêuticas, reduzindo distrações.",
+          "Organização Sensorial dos Espaços: Distribuição que considera os diferentes níveis de estímulos sensoriais presentes.",
+          "Segurança e Proteção: Preservação da integridade física, emocional e psicológica, com medidas preventivas de infraestrutura e circulação.",
+          "Área de Espera e Recepção: Acolhedora, funcional, com mobiliário confortável, sinalização clara, ruído controlado e iluminação apropriada.",
+          "Instalações Sanitárias: Vaso adaptado, lavatório acessível, barras de apoio, espelho em altura compatível, itens dimensionados para o público infantil e sanitários PCD (NBR 9050).",
+          "Área de Processamento e Higienização de Materiais: Pia, bancada de apoio, armários e insumos para desinfecção dos recursos terapêuticos.",
+          "Áreas Administrativas: Mobiliário ergonômico, informática, arquivos e suporte operacional.",
+          "Depósito de Material de Limpeza (DML): Área específica para guarda organizada e segura de produtos de limpeza.",
+          "Copa ou Espaço de Apoio: Geladeira, purificador de água, micro-ondas e mobiliário para refeições.",
+          "Espaço Lúdico e de Integração: Brinquedos, mobiliário infantil seguro e recursos por faixa etária.",
+          "Ambiente para Treinamento de Atividades de Vida Diária (AVDs): Espaço estruturado reproduzindo situações do cotidiano (autocuidado, higiene, alimentação, organização pessoal).",
+          "Salas de Terapias Especializadas: Recursos e equipamentos compatíveis com o perfil assistencial e modalidades de reabilitação."
+        ]
+      },
+      {
+        id: "sub-5-9",
+        title: "5.9 Recursos Terapêuticos e Equipamentos",
+        content: [
+          "Salas para Desenvolvimento de Competências: Espaço multifuncional destinado à realização de treinamentos de habilidades socioemocionais, reuniões clínicas e alinhamentos técnicos da equipe multidisciplinar, focado na psicoeducação, treinamento parental e articulação escolar.",
+          "Materiais Lúdicos Terapêuticos: Jogos pedagógicos e cognitivos, brinquedos educativos estruturados, materiais para treino de habilidades sociais, recursos visuais e sequenciais, livros adaptados, brinquedos simbólicos, materiais para coordenação motora fina e global, recursos para AVDs e mobiliário adequado (mesa, cadeira e tatame de no mínimo 1cm de espessura).",
+          "Salas de Fisioterapia e/ou Psicomotricidade: Suportes organizadores para halteres, tatames de alta densidade (3,0 cm x 3,0 cm de espessura), espelhos para biofeedback visual, bolas de Bobath (fitballs), mini camas elásticas, esteira ergométrica, barras paralelas para treino de marcha, simulador elíptico, bicicleta ergométrica, faixas elásticas, pranchas de equilíbrio, escadas terapêuticas, caneleiras e dispositivos auxiliares de marcha.",
+          "Salas ou Ginásios para Terapia Ocupacional com Integração Sensorial: Dimensão mínima adequada para 2 terapeutas com atendimento individualizado (entre 20 m² e 30 m²), pé-direito alto (mínimo 2,80 m) para suspensões seguras. Piso totalmente coberto por tatames de densidade firme com espessura mínima de 30 mm (3 cm) antiderrapantes e contínuos (ou colchonetes de 3 cm sobrepostos). Trilho ou ponto de ancoragem fixo seguro, com mosquetões de alta resistência e destorcedores 360º. É VEDADO O USO DE CORRENTES METÁLICAS (risco de fraturas, desgaste e impacto na cabeça). No mínimo 3 tipos diferentes de equipamentos suspensos (plataforma retangular/circular, rede de lycra, pneu, tubão, balanço swing, trapézio, escadas, argolas ou rolo) com espaço livre de no mínimo 1 metro de distância de obstáculos. Equipamentos de solo: almofadões, túneis, corda grossa, boomerang de lycra e objetos ponderados.",
+          "Infraestrutura e Equipamentos Recomendados para Atendimento pelo Método PediaSuit/TheraSuit: Sala ampla climatizada, piso antiderrapante com tatames emborrachados, rampa de acessibilidade e gaiola de habilidades com itens obrigatórios descritos na tabela abaixo:"
         ],
         table: {
-          headers: ["Item / Recurso Obrigatório", "Quantidade Mínima Exigida"],
+          headers: ["Item / Recurso do Método PediaSuit", "Quantidade / Especificação"],
           rows: [
-            ["Jogo de pesos variados", "01 jogo (6 unidades)"],
-            ["Jogo de roldanas técnicas", "02 unidades"],
+            ["Gaiola de Habilidades", "01 unidade instalada"],
+            ["Jogo de pesos variados", "01 jogo com 6 unidades"],
+            ["Jogo de roldanas", "02 unidades"],
             ["Par de pegaduras", "01 par"],
             ["Cordas estilo rapel", "10 unidades"],
-            ["Bungees (2 de 1,20m / 8 de 1m / 2 de 50cm)", "12 unidades"],
-            ["Par de botas de couro legítimo", "01 par"],
-            ["Cinto de couro (tamanhos variados)", "Conforme grade de atendimento"],
-            ["Par de suportes para cotovelo / pedia tornozeleira", "01 par de cada"],
+            ["Bungees", "12 unidades (2 de 1,20m, 8 de 1m, 2 de 50 cm)"],
+            ["Par de botas de couro", "01 par"],
+            ["Cinto de couro", "Tamanhos variados"],
+            ["Par de suporte para cotovelo", "01 par"],
+            ["Par de pedia tornozeleira", "01 par"],
             ["Ganchos metálicos em S", "24 unidades"],
-            ["Faixas de suspensão (tamanhos variados)", "12 unidades"],
-            ["Cinto de oito pontos / Paraquedas técnico", "01 unidade de cada"]
+            ["Faixas suspensão", "12 unidades (tamanhos variados)"],
+            ["Cinto de oito pontos", "01 unidade"],
+            ["Paraquedas", "01 unidade"],
+            ["Vestes terapêuticas complementares", "Tamanhos variados (XXS, XS, S, L, XL)"],
+            ["Recursos complementares de marcha e equilíbrio", "Barras paralelas, escadas e rampas terapêuticas, pranchas e discos de equilíbrio, bolas de diferentes tamanhos, rolos, mini cama elástica, steps e espelhos para feedback visual"]
           ]
         }
       }
