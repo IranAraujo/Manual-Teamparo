@@ -4,18 +4,39 @@ export const chapters6to11: Chapter[] = [
   {
     id: "chap-6",
     number: 6,
-    title: "Sobre a Prestação de Serviços por Clínicas Não Credenciadas",
-    introduction: "Regula o acompanhamento e regulação técnica de prestadores que realizam atendimentos por liminares ou acordos judiciais.",
+    title: "Sobre a Prestação de Serviços Realizados por Clínicas Não Credenciadas",
+    introduction: "Nos casos em que, em razão de insuficiência de rede, determinações judiciais, acordos administrativos ou outras situações devidamente autorizadas, sejam realizados atendimentos terapêuticos em clínicas ou por profissionais que não possuam credenciamento com a Unimed Natal, os serviços prestados deverão ser submetidos aos mesmos critérios técnicos, assistenciais, administrativos e de auditoria estabelecidos neste Manual de Boas Práticas.\n\nSendo assim, toda prestação de serviço firmada entre as partes deverá observar e atender aos requisitos de qualidade, segurança, rastreabilidade, documentação e conformidade assistencial estabelecidos pela Auditoria Especializada, bem como às normas e diretrizes institucionais aplicáveis.\n\nEssa exigência está relacionada à responsabilidade da Operadora quanto ao acompanhamento, monitoramento e auditoria da assistência disponibilizada aos seus beneficiários, especialmente no que se refere à segurança do paciente, a qualidade do cuidado, a rastreabilidade das informações assistenciais, a regularidade dos registros clínicos e a adequada utilização dos recursos custeados pelo plano de saúde.",
     illustrationType: "not-credentialed",
     imageSrc: "/illustrations/cap6.jpg",
     imageCaption: "Padrão sanitário e regulatório unificado em toda a rede assistencial.",
     subsections: [
       {
         id: "sub-6-1",
-        title: "Diretrizes de Regulação de Prestadores Não Credenciados",
+        title: "6.1 Documentação para Acompanhamento e Auditoria",
         content: [
-          "Caso existam acordos administrativos ou decisões judiciais realizados por motivos de insuficiência de rede credenciada ou outras situações correlatas que autorizem a realização de terapias em clínicas que não possuam contratualização formal direta com a operadora, estes prestadores de serviços deverão obrigatoriamente ser regulados e auditados sob os mesmos rigorosos critérios sanitários, administrativos e técnicos aplicados à rede credenciada.",
-          "A exigência fundamenta-se nos princípios da corresponsabilidade da operadora na fiscalização e garantia da segurança e qualidade da assistência prestada a seus beneficiários. Portanto, os prestadores não credenciados devem cumprir integralmente todas as exigências administrativas de documentação, regras de biometria, prontuários, registros de evoluções estruturadas diárias, controle rígido de frequências e cumprimento rigoroso das cargas horárias autorizadas."
+          "É importante destacar que todas as orientações administrativas e técnicas contidas neste manual são aplicáveis, quando cabível, aos prestadores não credenciados. Além disso, com o objetivo de complementar e assegurar a adequada análise das informações dos nossos beneficiários, a Auditoria poderá solicitar documentos e informações de natureza assistencial e administrativa por meio do sistema ou de outros canais institucionais.",
+          "Atualmente, os seguintes documentos são solicitados por meio do Portal do Prestador:",
+          "I – Folha de frequência: Documento destinado para comprovar a presença do beneficiário e a efetiva realização das sessões terapêuticas, devendo conter informações completas, fidedignas e compatíveis com os atendimentos realizados.",
+          "II – Formulário de Auditoria Qualitativa - Acompanhamento Terapêutico: Objetiva o registro e a avaliação qualitativa da assistência prestada em cada modalidade terapêutica, permitindo o acompanhamento da evolução clínica e funcional do beneficiário, dos objetivos terapêuticos estabelecidos, das condutas adotadas e dos resultados observados.",
+          "Esses documentos constituem elementos essenciais para a avaliação da qualidade e da segurança da assistência, uma vez que possibilitam verificar a coerência entre o diagnóstico, os objetivos terapêuticos, o plano de tratamento, a carga horária autorizada e efetivamente executada, os registros de evolução e os resultados alcançados.",
+          "A adequada documentação também contribui para a continuidade do cuidado, a tomada de decisões relacionadas ao acompanhamento terapêutico e a identificação de eventuais necessidades de adequação ou reavaliação da assistência."
+        ]
+      },
+      {
+        id: "sub-6-2",
+        title: "6.2 Solicitação e Envio da Documentação",
+        content: [
+          "As solicitações de documentação realizadas pela Auditoria Especializada são solicitadas e encaminhadas por meio do Portal do Prestador.",
+          "Após o recebimento da solicitação, o prestador deverá providenciar o envio dos documentos requeridos, devidamente preenchidos, por meio do sistema disponibilizado pela Unimed Natal, no prazo de até 72 (setenta e duas) horas, salvo quando houver prazo diverso expressamente informado pela Auditoria.",
+          "É responsabilidade do prestador acompanhar as solicitações disponibilizadas no Portal do Prestador e assegurar o envio da documentação dentro do prazo estabelecido."
+        ]
+      },
+      {
+        id: "sub-6-3",
+        title: "6.3 Não Conformidades e Medidas Administrativas",
+        content: [
+          "A documentação apresentada deverá ser completa, legível, fidedigna e compatível com a assistência efetivamente prestada.",
+          "A identificação de não conformidades poderá resultar na adoção das medidas administrativas cabíveis, conforme as normas, critérios e procedimentos estabelecidos pela Unimed Natal, incluindo, quando aplicável, a glosa dos atendimentos."
         ]
       }
     ]
@@ -24,33 +45,45 @@ export const chapters6to11: Chapter[] = [
     id: "chap-7",
     number: 7,
     title: "Sobre a Orientação e o Treino Parental",
-    introduction: "A cooperação familiar é um pilar de sustentabilidade nos resultados terapêuticos de pacientes neurodivergentes.",
+    introduction: "A orientação parental constitui um eixo estruturante do cuidado terapêutico, especialmente nas intervenções voltadas ao desenvolvimento infantil, aos transtornos do neurodesenvolvimento e aos processos de reabilitação funcional. A participação ativa da família é reconhecida como componente essencial do tratamento, uma vez que favorece a generalização, manutenção e sustentabilidade dos ganhos terapêuticos nos ambientes naturais da criança.\n\nA relevância da orientação parental está relacionada à sua capacidade de ampliar os efeitos das intervenções para além do ambiente clínico, promovendo a aplicação das estratégias terapêuticas no contexto domiciliar, escolar e comunitário. Dessa forma, potencializa-se o desenvolvimento de habilidades funcionais e aumenta-se a probabilidade de que os ganhos obtidos em terapia sejam incorporados à rotina do beneficiário.\n\nQuando adequadamente orientados, pais e cuidadores tornam-se participantes ativos do processo terapêutico, contribuindo para a oferta de oportunidades de aprendizagem, estimulação e prática das habilidades trabalhadas em sessão, sem substituir a atuação dos profissionais responsáveis pelo tratamento. Esse envolvimento favorece a consistência das intervenções, reduz a ocorrência de condutas contraditórias e promove maior alinhamento entre os objetivos terapêuticos e as estratégias adotadas nos diferentes contextos de vida da criança.\n\nAlém disso, familiares e cuidadores orientados tendem a identificar com maior precisão mudanças no comportamento, na comunicação, na interação social, na autonomia e em outras áreas do desenvolvimento, contribuindo com informações relevantes para o monitoramento da evolução clínica e para a revisão periódica do Plano Terapêutico Individualizado (PTI).",
     illustrationType: "parental",
     imageSrc: "/illustrations/cap7.jpg",
     imageCaption: "Treinamento parental: capacitação estruturada de pais como agentes terapêuticos ativos no lar.",
     subsections: [
       {
         id: "sub-7-1",
-        title: "Caracterização da Orientação Parental",
+        title: "7.1 Caracterização da Orientação Parental",
         content: [
-          "A orientação parental constitui um eixo estruturante do cuidado terapêutico. Em abordagens baseadas na Análise do Comportamento Aplicada (ABA) e no Modelo Denver de Intervenção Precoce (ESDM), a participação ativa da família é reconhecida como componente essencial para promover a generalização e a sustentabilidade dos ganhos terapêuticos nos ambientes naturais da criança.",
-          "Quando adequadamente orientados, pais e cuidadores atuam como participantes ativos, garantindo a consistência das intervenções e o manejo funcional de comportamentos desafiadores de maneira ética, segura e não coercitiva, sem substituir, contudo, a atuação técnica direta dos profissionais especialistas da saúde.",
-          "Para fins assistenciais e regulatórios, a orientação parental deve constituir uma intervenção estruturada, planejada e diretamente vinculada aos objetivos do Plano Terapêutico Individualizado (PTI), sendo expressamente vedada sua limitação a comunicações breves informais em corredores ou avisos parciais administrativos."
+          "A Unimed Natal reconhece a orientação parental como um componente fundamental das intervenções em terapias especializadas, sendo recomendável que os serviços assistenciais ofereçam suporte técnico aos familiares e cuidadores para:"
+        ],
+        bullets: [
+          "Compreender o diagnóstico e o perfil funcional do beneficiário;",
+          "Acompanhar os objetivos terapêuticos e a evolução do tratamento;",
+          "Reproduzir estratégias terapêuticas nos ambientes naturais;",
+          "Favorecer a generalização e manutenção das habilidades adquiridas;",
+          "Lidar com comportamentos desafiadores de maneira ética, segura e não coercitiva;",
+          "Organizar rotinas, contextos de aprendizagem, comunicação e estimulação adequados às necessidades do beneficiário;",
+          "Promover autonomia, participação social e funcionalidade nas atividades da vida diária."
         ]
       },
       {
         id: "sub-7-2",
-        title: "Obrigatoriedade de Registro de Orientação Parental em Prontuário",
+        title: "7.2 Diretrizes de Planejamento e Registro em Prontuário",
         content: [
-          "As atividades de orientação e treinamento de pais devem ser necessariamente registradas de forma individual e detalhada no prontuário do beneficiário, contendo de forma compulsória as seguintes informações:"
+          "Para fins assistenciais, a orientação parental deve constituir uma intervenção estruturada, planejada e alinhada aos objetivos estabelecidos no Plano Terapêutico Individualizado (PTI), não se restringindo a comunicações breves sobre rotina, agendamento, questões administrativas ou entrega de informações sem conteúdo clínico-terapêutico.",
+          "A orientação deve apresentar objetivos definidos e manter relação direta com as necessidades identificadas durante o acompanhamento do beneficiário, contribuindo para a generalização das habilidades desenvolvidas, o manejo funcional de comportamentos, a promoção da autonomia e o fortalecimento da participação familiar no processo terapêutico.",
+          "Registro em Prontuário: As atividades de orientação e treinamento parental devem estar devidamente registradas no prontuário do beneficiário, de forma a demonstrar a efetiva realização da intervenção e sua vinculação ao plano terapêutico.",
+          "Os registros devem conter, minimamente:"
         ],
         bullets: [
-          "Data da atividade e identificação funcional do profissional responsável pela orientação;",
-          "Nome dos participantes, pais e responsáveis presentes na sessão de treino;",
-          "Objetivos específicos traçados para a orientação ou treinamento do dia de forma clara e vinculada ao plano;",
-          "Temas clínicos abordados, técnicas recomendadas, estratégias ensinadas e orientações fornecidas;",
-          "Registro das dúvidas apresentadas pela família e uma evolução descritiva do engajamento familiar no processo;",
-          "Pactuações de metas específicas e encaminhamentos acordados para execução em ambiente domiciliar ou escolar."
+          "Data da atividade;",
+          "Identificação do profissional responsável;",
+          "Participantes presentes;",
+          "Objetivos da orientação ou treinamento;",
+          "Temas abordados;",
+          "Estratégias e recomendações fornecidas;",
+          "Habilidades ou comportamentos trabalhados;",
+          "Encaminhamentos, metas e orientações pactuadas para acompanhamento no ambiente natural."
         ]
       }
     ]
@@ -59,50 +92,59 @@ export const chapters6to11: Chapter[] = [
     id: "chap-8",
     number: 8,
     title: "Sobre o Papel da Família e o Contrato Terapêutico",
-    introduction: "O papel formal e jurídico da família e o estabelecimento de um contrato de tratamento transparente são indissociáveis para a eficácia do percurso clínico do paciente neurodivergente.",
+    introduction: "O contrato terapêutico constitui o instrumento formal que estabelece as diretrizes da relação assistencial, definindo objetivos, responsabilidades, limites éticos, condições operacionais do atendimento, frequência das intervenções, critérios de monitoramento, políticas de faltas, comunicação entre as partes e demais aspectos necessários à adequada condução do tratamento. Trata-se de elemento essencial para a organização do cuidado, a segurança assistencial e a manutenção do enquadre terapêutico.\n\nNo contexto das terapias especializadas voltadas às pessoas neurodivergentes, a família ocupa posição central no processo de cuidado. Além de representar a principal fonte de informações sobre o histórico clínico, comportamental e funcional do beneficiário, os responsáveis legais exercem papel determinante na generalização das habilidades desenvolvidas em terapia, na adesão ao tratamento e na sustentação das estratégias terapêuticas nos ambientes naturais de convivência, especialmente no contexto domiciliar e escolar.\n\nTal compreensão encontra respaldo nos princípios da atenção centrada na pessoa e na família, amplamente adotados pelas boas práticas assistenciais contemporâneas, bem como nas diretrizes do Estatuto da Criança e do Adolescente (Lei nº 8.069/1990), que atribui à família o dever de proteção integral, acompanhamento e promoção do desenvolvimento da criança e do adolescente.",
     illustrationType: "family",
     imageSrc: "/illustrations/cap8.jpg",
     imageCaption: "Coparticipação familiar e termo de consentimento livre e esclarecido (TCLE).",
     subsections: [
       {
         id: "sub-8-1",
-        title: "Presença e Responsabilidade Familiar nas Dependências Clínicas",
+        title: "8.1 Termo de Consentimento e Responsabilidades Formais",
         content: [
-          "O contrato terapêutico constitui o instrumento formal que estabelece as diretrizes da relação assistencial, definindo objetivos, responsabilidades, limites éticos, condições operacionais de atendimento, política de faltas, formas de comunicação e desligamento do tratamento. Trata-se de elemento essencial para a organização, segurança jurídica e manutenção conceitual do enquadre clínico.",
-          "A família ocupa posição central no processo. Além de representar a principal fonte de informações sobre o histórico clínico, exercem papel determinante na generalização de novas habilidades aprendidas nos ambientes naturais da convivência (casa, lazer).",
-          "Essa compreensão está amparada nos preceitos da atenção centrada na família e no Estatuto da Criança e do Adolescente (ECA - Lei nº 8.069/1990), que impõe proteção integral e acompanhamento do desenvolvimento do menor.",
-          "Dadas as particularidades, recomenda-se fortemente que ao menos um responsável legal permaneça nas dependências da clínica ou em local de fácil acesso imediato durante todo o período de realização de cada sessão de terapia especializado da criança. Essa diretriz fundamenta-se na segurança do paciente, suporte a desregulações e continuidade do cuidado. A permanência do responsável possibilita uma resposta rápida em situações prioritárias como:"
+          "Torna-se imprescindível a formalização do Termo de Consentimento Livre e Esclarecido e do Contrato Terapêutico, documentos nos quais deverão constar, de forma clara e objetiva, as responsabilidades da equipe assistencial, dos responsáveis legais e do próprio serviço, contemplando, entre outros aspectos:"
         ],
         bullets: [
-          "Necessidade de autorizações expressas imediatas para procedimentos ou condutas clínicas inesperadas;",
-          "Manejo cooperativo de intercorrências clínicas agudas ou flutuações comportamentais extremas e surtos do menor;",
-          "Episódios de profunda desregulação sensorial, emocional ou agressividade que demandem a parceria dos pais ou cuidadores;",
-          "Necessidade de coleta imediata de informações complementares sobre o contexto diário para subsidiar decisões técnicas;",
-          "Efetuar intervenção ou encaminhamento urgente a serviços médicos ou hospitalares de emergência em intercorrências;",
-          "Interrupção precoce justificada da sessão por motivos físicos, clínicos ou de segurança institucional."
+          "Definição dos responsáveis legais;",
+          "Regras de comunicação entre família e equipe terapêutica;",
+          "Frequência mínima de reuniões de orientação parental e devolutivas clínicas;",
+          "Diretrizes para aplicação das estratégias terapêuticas em ambiente domiciliar;",
+          "Critérios de acompanhamento da evolução terapêutica;",
+          "Condições para manutenção, revisão, suspensão ou encerramento do tratamento;",
+          "Responsabilidades relacionadas à segurança e ao acompanhamento do beneficiário durante sua permanência no serviço."
         ]
       },
       {
         id: "sub-8-2",
-        title: "Papel e Objetivos Principais do Contrato Terapêutico",
+        title: "8.2 Presença e Disponibilidade do Responsável nas Dependências Clínicas",
         content: [
-          "O Contrato Terapêutico e o Termo de Consentimento Livre e Esclerecido (TCLE) tornam-se indispensáveis aos prestadores da rede especializada e devem conter obrigatoriamente:",
-          "1. Definição explícita dos responsáveis legais, financeiros e assistenciais do tratamento;",
-          "2. Regras claras de reciprocidade e canais de comunicação oficializados entre família e terapeutas;",
-          "3. Frequência mínima de reuniões estabelecidas para fins de devolutivas clínicas e orientações;",
-          "4. Diretrizes explícitas para replicação e aplicação de táticas comportamentais no ambiente doméstico;",
-          "5. Critérios técnicos para fins de acompanhamento analítico-funcional e reavaliações estruturais;",
-          "6. Condições para manutenção do paciente na agenda, termos de suspensão temporária por faltas consecutivas ou encerramento motivado;",
-          "7. Responsabilidades explícitas de segurança, guarda e acompanhamento do menor durante sua permanência física no estabelecimento."
+          "Considerando as particularidades clínicas frequentemente observadas em indivíduos com transtornos do neurodesenvolvimento, recomenda-se que ao menos um responsável legal permaneça nas dependências da clínica ou em local previamente definido, de fácil acesso e com possibilidade de comparecimento imediato sempre que solicitado pela equipe assistencial.",
+          "Essa recomendação fundamenta-se em critérios de segurança do paciente, continuidade do cuidado e suporte assistencial, não se configurando como mera exigência administrativa. A presença ou disponibilidade imediata do responsável possibilita resposta rápida diante de situações que possam demandar:"
         ],
         bullets: [
-          "Garantir clareza de expectativas e regras operacionais entre todas as partes integradas;",
-          "Formalizar por escrito a corresponsabilidade técnica e ética da família na replicação das metas;",
-          "Assegurar a participação ativa diária dos cuidadores no desenvolvimento de novas condutas e autonomias;",
-          "Promover a integridade física e a segurança de todos, facilitando a gestão rápida de incidentes e intercorrências;",
-          "Salvaguardar juridicamente e eticamente o paciente, a família, os profissionais atuantes e a instituição de saúde;",
-          "Favorecer a adesão, assiduidade, continuidade e efetividade resolutiva do tratamento multiprofissional;",
-          "Estabelecer critérios transparentes e objetivos para reavaliações de carga horária e planejamento de alta médica."
+          "Autorização para procedimentos ou condutas não previamente pactuadas;",
+          "Manejo de intercorrências clínicas ou comportamentais inesperadas;",
+          "Episódios de desregulação emocional ou comportamental que exijam participação da família;",
+          "Necessidade de informações complementares relevantes para a tomada de decisão clínica;",
+          "Encaminhamento para avaliação médica ou serviços de urgência, quando necessário;",
+          "Interrupção precoce da sessão por questões clínicas ou de segurança."
+        ]
+      },
+      {
+        id: "sub-8-3",
+        title: "8.3 Objetivos Principais do Contrato Terapêutico",
+        content: [
+          "A ausência de um contrato terapêutico claramente estabelecido ou o descumprimento sistemático das responsabilidades pactuadas podem resultar em fragilização do enquadre clínico, conflitos entre as partes, dificuldades de adesão ao tratamento e prejuízos aos desfechos terapêuticos.",
+          "Sob essa perspectiva, o contrato terapêutico não se limita a um instrumento administrativo ou jurídico, constituindo-se como elemento estruturante do Plano Terapêutico Individualizado (PTI), promovendo alinhamento de expectativas, corresponsabilização dos envolvidos e maior segurança para pacientes, familiares, profissionais e instituições.",
+          "Assim, o contrato terapêutico tem como objetivos principais:"
+        ],
+        bullets: [
+          "Garantir clareza de expectativas entre todas as partes envolvidas;",
+          "Formalizar a corresponsabilidade da família no cuidado;",
+          "Assegurar a participação ativa dos responsáveis no processo terapêutico;",
+          "Promover a segurança assistencial e a adequada gestão de intercorrências;",
+          "Proteger ética e juridicamente o paciente, a família, os profissionais e a instituição;",
+          "Favorecer a adesão, continuidade e efetividade do tratamento;",
+          "Definir critérios objetivos para monitoramento, revisão e alta terapêutica."
         ]
       }
     ]
@@ -111,31 +153,29 @@ export const chapters6to11: Chapter[] = [
     id: "chap-9",
     number: 9,
     title: "Sobre o Papel da Escola",
-    introduction: "A consolidação e a generalização do aprendizado do beneficiário neurodivergente transcendem a clínica, necessitando de uma estreita articulação com as instituições de ensino.",
+    introduction: "O desenvolvimento global do beneficiário neurodivergente pressupõe a continuidade do suporte terapêutico além das paredes do cenário clínico. A Unimed Natal reconhece a articulação entre a equipe assistencial, o núcleo familiar e a instituição de ensino como um fator crítico de sucesso para a generalização das habilidades adquiridas.",
     illustrationType: "school",
     imageSrc: "/illustrations/cap9.jpg",
-    imageCaption: "Interlocução com a escola e suporte à inclusão escolar do aluno neurodivergente.",
+    imageCaption: "Interlocução pedagógica e inclusão escolar do aluno neurodivergente.",
     subsections: [
       {
         id: "sub-9-1",
-        title: "Articulação e Mediação Terapêutica Escolar",
+        title: "9.1 Articulação Intersetorial e Mediação Terapêutica Escolar",
         content: [
-          "O desenvolvimento global do estudante pressupõe a continuidade do suporte terapêutico. A Unimed Natal reconhece a articulação entre a equipe assistencial clínica, o núcleo familiar e a escola de ensino como fator crítico de sucesso absoluto para a plena generalização das novas habilidades adquiridas.",
-          "• Mediação Terapêutica Escolar: Nos cenários onde há determinação técnica robusta ou determinação jurídica judicial formalizada para atuação do Atendente Terapêutico (AT) ou mediador escolar, a clínica de origem é tecnicamente corresponsável por alinhar os planos de manejo comportamental e o PTI com o corpo docente e a coordenação pedagógica da escola.",
-          "• Emissão de Relatórios Multidisciplinares Contextuais: A equipe clínica de terapeutas deve formalmente fornecer relatórios e pareceres analíticos para subsidiar a construção e revisão periódica do PDI (Plano de Desenvolvimento Individualizado) escolar do aluno.",
-          "• Via de Mão Dupla: O relatório pedagógico anual e o comprovante ou declaração de frequência periódicos emitidos pela escola devem ser anexados de forma compulsória ao prontuário eletrônico do paciente a cada 6 (seis) meses, funcionando como métrica essencial de validação da eficácia terapêutica em ambiente comunitário e social.",
-          "• Comunicação Proativa: Recomenda-se realizar reuniões de alinhamento técnico de modo regular (remoto ou presencial) entre o coordenador clínico de ABA e a chefia pedagógica escolar para mitigar divergências e unificar tratamentos de comportamento."
+          "• Mediação Terapêutica Escolar: Nos cenários em que há determinação técnica ou jurídica para a atuação do Atendente Terapêutico (AT) ou mediador em ambiente escolar, a clínica de origem é responsável por alinhar o plano de manejo comportamental e pedagógico com o corpo docente da escola.",
+          "• Emissão de Relatórios Multidisciplinares Contextuais: A equipe terapêutica deve fornecer subsídios informacionais à escola para a construção do Plano de Desenvolvimento Individualizado (PDI) do aluno. Em contrapartida, o relatório pedagógico e a declaração de frequência emitidos pela escola deverão ser integrados ao prontuário do paciente a cada 6 (seis) meses, funcionando como métrica de validação da eficácia terapêutica no ambiente social do indivíduo.",
+          "• Comunicação Proativa: Recomenda-se a realização de reuniões periódicas (virtuais ou presenciais) entre o coordenador do caso clínico e a coordenação pedagógica da escola, visando mitigar divergências de conduta no manejo de comportamentos desafiadores."
         ]
       },
       {
         id: "sub-9-2",
-        title: "9.1 Declaração e Relatório Escolar",
+        title: "9.2 Declaração e Relatório Escolar",
         content: [
-          "Embora não haja cobertura assistencial regulamentar padrão obrigatória para tratamentos dentro do recinto escolar (exceto casos motivados por determinações judiciais/liminares), esses documentos são essenciais para o acompanhamento clínico. Finalidades operacionais dos documentos:"
-        ],
-        bullets: [
-          "Declaração Escolar: Comprovar vínculo ativo de matrícula e a assiduidade de frequência escolar do beneficiário (com atualização semestral); registrar informações de inserção educacional; e dar suporte a solicitações regulatórias de regulação da carga horária clínica.",
-          "Relatório Escolar: Descrever o desempenho acadêmico, social e pedagógico do aluno; classificar as dificuldades específicas de comunicação, socialização e barreiras físicas; subsidiar o desenho integrado dos objetivos educacionais/terapêuticos; e orientar revisões de metas do PTI clínico."
+          "Apesar de não existir cobertura assistencial obrigatória, alguns pacientes realizam terapias de intervenção comportamental fora do ambiente clínico como nos ambientes escolares. A maioria desses casos devido à judicializações.",
+          "Nos casos de beneficiários que estejam realizando terapias de intervenção comportamentais como ABA ou DENVER em ambiente escolar, a Declaração e o Relatório Escolar constituem documentos complementares essenciais para a compreensão global da evolução terapêutica e para garantir a plena execução das terapias realizadas para esse beneficiário, sendo fundamentais para a integração intersetorial do cuidado e monitoramento de desfechos.",
+          "Finalidades dos Documentos:",
+          "Declaração escolar:\n• Comprovar matrícula e frequência escolar do beneficiário (devendo ser atualizada a cada 06 meses);\n• Registrar informações básicas sobre inserção escolar;\n• Subsidiar solicitações assistenciais e continuidade terapêutica.",
+          "Relatório escolar:\n• Descrever o desempenho pedagógico e comportamental do aluno;\n• Identificar dificuldades de aprendizagem, comunicação e socialização;\n• Subsidiar o planejamento terapêutico e educacional integrado;\n• Apoiar a construção e revisão do Plano Terapêutico Individualizado (PTI)."
         ]
       }
     ]
@@ -143,20 +183,30 @@ export const chapters6to11: Chapter[] = [
   {
     id: "chap-10",
     number: 10,
-    title: "Protocolo de Gerenciamento de Crises Comportamentais",
-    introduction: "Informa os padrões obrigatórios para o manejo protetivo de desorganizações sensoriais graves e picos de agressividade física em conformidade com as diretrizes de direitos humanos.",
+    title: "Protocolo de Gerenciamento e Mitigação de Crises Comportamentais",
+    introduction: "Os prestadores que ofertam serviços de intervenção comportamental deverão possuir Procedimento Operacional Padrão (POP) para o gerenciamento de crises comportamentais, baseado em evidências científicas, priorizando a dignidade do beneficiário, a segurança assistencial e os princípios éticos dos conselhos profissionais.",
     illustrationType: "crisis",
     imageSrc: "/illustrations/cap10.jpg",
     imageCaption: "Manejo seguro de crises e sala de autorregulação/descompressão sensorial.",
     subsections: [
       {
         id: "sub-10-1",
-        title: "Manejo Seguro de Crises e Desescalonamento",
+        title: "10.1 Ambiente Terapêutico Seguro e Qualificação da Equipe",
         content: [
-          "Todos os prestadores e clínicas de terapêuticas devem possuir e certificar formalmente um Procedimento Operacional Padrão (POP) detalhado voltado ao manejo seguro de crises extremas, atos de auto ou heteroagressão e desorganização sensorial profunda.",
-          "• Equipamentos de Proteção e Amortecimento de Impacto: As clínicas físicas de reabilitação e desenvolvimento devem dispor de ambientes ou salas de descompressão temporária seguros, livres de materiais perfurocortantes, quinas vivas ou quinas de móveis rígidos sem proteção. Devem conter almofadas de absorção de impacto de solo, tapetes macios e recursos táteis calmos de autorregulação emocional.",
-          "• Capacitação em Manejo Físico Protetivo Seguro: FICA TERMINANTEMENTE PROIBIDA QUALQUER PRÁTICA COERCITIVA, PUNITIVA, CONDUTAS DE ISOLAMENTO PUNITIVO OU EXPOSIÇÃO FÍSICA E MORAL DO BENEFICIÁRIO DO PLANO.",
-          "• A equipe clínica deve receber treinamento contínuo certificado em técnicas de proteção direcionada passiva, contenção física estritamente protetiva emergencial (aplicável exclusivamente em caso de risco real iminente de graves lesões físicas ao paciente ou a terceiros) e técnicas estruturadas de desescalonamento verbal e modificação ambiental, em conformidade com os regulamentos éticos dos conselhos profissionais."
+          "• Ambiente Terapêutico Seguro: A unidade deverá dispor de ambiente para descompressão temporária, livre de riscos físicos e equipado com recursos de amortecimento e autorregulação sensorial, compatíveis com o perfil dos beneficiários.",
+          "• Qualificação da Equipe: A equipe deverá possuir treinamento específico e certificação vigente em protocolos reconhecidos de gerenciamento seguro de crises comportamentais, com medidas de fidelidade e atualização periódica (ex.: PCM, CPI, MAPA, PSCA ou equivalentes).",
+          "• Dimensionamento por Turno: Cada turno de funcionamento deverá contar, no mínimo, com:\n  - 01 coordenador ou responsável técnico certificado, para supervisão dos procedimentos; e\n  - Profissionais assistenciais certificados, em quantitativo compatível com o perfil assistencial e o dimensionamento da unidade."
+        ]
+      },
+      {
+        id: "sub-10-2",
+        title: "10.2 Princípios do Manejo e Regulação de Contenção Física",
+        content: [
+          "São VEDADAS práticas coercitivas, punitivas ou que atentem contra a integridade física, psicológica ou a dignidade do beneficiário.",
+          "O manejo deverá priorizar:",
+          "• prevenção e identificação precoce da escalada comportamental;\n• técnicas de desescalonamento verbal, ambiental e comportamental;\n• estratégias de proteção e autorregulação;\n• utilização da intervenção menos restritiva possível.",
+          "A contenção física somente poderá ser utilizada como medida excepcional, temporária e exclusivamente protetiva, diante de risco iminente de auto ou heteroagressão, por profissionais certificados, conforme POP institucional, com monitoramento contínuo e registro do evento.",
+          "Objetivo: assegurar um manejo ético, seguro e baseado em evidências, reduzindo o risco de lesões ao beneficiário, à equipe e a terceiros."
         ]
       }
     ]
@@ -165,85 +215,79 @@ export const chapters6to11: Chapter[] = [
     id: "chap-11",
     number: 11,
     title: "Da Alta Terapêutica",
-    introduction: "Regulamenta o processo técnico, ético e planejado de descontinuidade do tratamento com base nos desfechos clínicos e ganhos sustentáveis de autonomia funcional.",
+    introduction: "A alta terapêutica constitui uma etapa integrante e indissociável do processo assistencial, devendo ser compreendida como o encerramento planejado, técnico, ético, gradual e consensual do acompanhamento terapêutico, realizado quando os objetivos estabelecidos no Plano Terapêutico Individual (PTI) ou Projeto Terapêutico Singular (PTS) forem alcançados total ou parcialmente em nível suficiente para promover ganhos funcionais significativos, autonomia e participação social.\n\nNos serviços especializados voltados às pessoas neurodivergentes, a alta não deve ser interpretada como simples interrupção do cuidado ou encerramento administrativo do atendimento. Trata-se de um processo clínico estruturado que representa a consolidação dos resultados alcançados, a ampliação da capacidade funcional e o fortalecimento dos recursos individuais, familiares e comunitários necessários para a continuidade do desenvolvimento em ambientes naturais de vida.\n\nEm consonância com os princípios da Reforma Psiquiátrica Brasileira, da Reabilitação Psicossocial e da atenção centrada na pessoa, a alta deve favorecer o protagonismo do indivíduo, sua inclusão social, o exercício da cidadania e a construção de projetos de vida significativos, reconhecendo a pessoa neurodivergente como sujeito de direitos e participante ativa das decisões relacionadas ao seu cuidado.",
     illustrationType: "discharge",
     imageSrc: "/illustrations/cap11.jpg",
     imageCaption: "Celebração de conquistas funcionais e transição de alta terapêutica planejada.",
     subsections: [
       {
         id: "sub-11-1",
-        title: "11.1 Conceito e Finalidade da Alta Terapêutica",
+        title: "11.1 A Alta ou a Transição do Cuidado como Parte do Processo de Reabilitação",
         content: [
-          "A alta terapêutica representa uma etapa clínica crucial, integrando o planejamento do cuidado desde as sessões de avaliação diagnóstica inicial. Caracteriza-se como o encerramento consensual, técnico, ético e estruturado do ciclo de uma especialidade de reabilitação, indicando que o paciente atingiu os marcos comportamentais e habilidades funcionais previstos em seu PTI ou PTS.",
-          "Não pode ser reduzida a uma interrupção burocrática ou decisão administrativa unilateral. Representa o atestado de independência do beneficiário para participar ativamente e sem suporte especializado contínuo de seus contextos normais de vida (familiar, escola, comunidade), alinhando-se aos pilares científicos da Classificação Internacional de Funcionalidade, Incapacidade e Saúde (CIF)."
+          "O programa de reabilitação constitui um processo individualizado, interdisciplinar e centrado na pessoa, no qual um conjunto de intervenções é desenvolvido por equipe multiprofissional com o objetivo de promover a melhor capacidade funcional possível, considerando aspectos físicos, cognitivos, comunicacionais, emocionais, comportamentais e sociais.",
+          "O foco das intervenções deve estar direcionado para a funcionalidade, definida como a capacidade do indivíduo de participar de forma ativa e significativa em seus contextos de vida, conforme os pressupostos da Classificação Internacional de Funcionalidade, Incapacidade e Saúde (CIF).",
+          "Nesse contexto, a alta integra o próprio processo de reabilitação e deve ser planejada desde o início do acompanhamento. Durante reuniões periódicas de equipe, devem ser discutidos:",
+          "• os objetivos terapêuticos estabelecidos;\n• a evolução funcional observada;\n• os desfechos clínicos e comportamentais;\n• a adesão do usuário e da família às orientações propostas;\n• a assiduidade ao tratamento;\n• os fatores ambientais facilitadores ou limitadores;\n• a necessidade de continuidade, modificação ou encerramento das intervenções.",
+          "A definição da alta deve decorrer da análise compartilhada desses elementos, fundamentada em evidências clínicas e funcionais."
         ]
       },
       {
         id: "sub-11-2",
         title: "11.2 Princípios Norteadores da Alta Terapêutica",
         content: [
-          "A tomada de decisão de alta deve pautar-se nas seguintes bases éticas e clínicas:"
+          "A alta terapêutica deve observar os seguintes princípios fundamentais:"
         ],
         bullets: [
-          "Centralidade na Pessoa: Total e integral respeito aos objetivos de vida, valores, potencialidades e escolhas individuais do paciente e familiares, desenhando um plano de alta acolhedor.",
-          "Funcionalidade: Priorizar a conquista real de autonomia e competências de participação prática no cotidiano, e não focar meramente no apagamento de sintomas ou tabelas abstratas de metas.",
-          "Autonomia e Autodeterminação: Estimular de forma constante a capacidade de autossuficiência e autogerência diária pelo usuário neurodivergente.",
-          "Participação Social: Mensurar o êxito do percurso de terapias pela qualidade de inserção do indivíduo em atividades escolares, de socialização, lazer e autonomia esportiva.",
-          "Continuidade do Cuidado: Entender a alta não como abandono, mas como uma transição planejada para suportes mais leves ou simples manutenção naturalizada se necessário.",
-          "Trabalho Colaborativo: Decisão colegiada de alta integrando debates conjuntos entre profissionais assistentes, auditor técnico, paciente e familiares."
+          "Centralidade na Pessoa: O processo de alta deve respeitar os objetivos, valores, necessidades e preferências do beneficiário, considerando seu contexto de vida e seus projetos pessoais.",
+          "Funcionalidade: A decisão pela alta deve priorizar indicadores de funcionalidade e participação social, e não exclusivamente a remissão de sintomas ou déficits.",
+          "Autonomia e Autodeterminação: A alta deve contribuir para o desenvolvimento da independência, da capacidade de tomada de decisão e do autogerenciamento das demandas cotidianas.",
+          "Participação Social: O sucesso terapêutico deve ser avaliado pela capacidade do indivíduo de participar dos ambientes familiares, escolares, comunitários, laborais e de lazer.",
+          "Continuidade do Cuidado: A alta não representa ruptura da assistência, mas transição planejada para outros recursos, serviços ou níveis de atenção quando necessários.",
+          "Trabalho Colaborativo: O beneficiário, seus familiares e a equipe multiprofissional devem participar ativamente da construção do plano de alta."
         ]
       },
       {
         id: "sub-11-3",
-        title: "11.3 Planejamento e 11.4 Critérios para Alta Terapêutica",
+        title: "11.3 Planejamento e Diálogo Transparente sobre a Alta",
         content: [
-          "O planejamento de alta clínica deve ser examinado preventivamente de forma periódica junto aos familiares nas discussões de reavaliação clínica.",
-          "Critérios objetivos para indicação de Alta Terapêutica (isolados ou conjuntos):"
-        ],
-        bullets: [
-          "Alcance dos Objetivos Terapêuticos: Cumprimento substantivo (parcial ou total) das metas previstas no PTI, com estabilidade evolutiva.",
-          "Funcionalidade e Participação: Independência em atividades cotidianas básicas (AVDs), autonomia comunicativa e inserção social satisfatória.",
-          "Estabilidade Clínica: Consolidação comportamental emocional, ausência de retrocessos clínicos significativos e redução de cargas assistenciais intensivas.",
-          "Recursos de Suporte Estabelecidos: Pais capacitados (com treino parental documentado), rede de apoio madura e ambiente adaptado.",
-          "Autogerenciamento: Domínio operacional de estratégias de manejo de stress e habilidade de buscar ajuda de forma independente quando necessário."
+          "O planejamento da alta deve iniciar desde os primeiros momentos do acompanhamento terapêutico e ser revisado periodicamente ao longo do processo de cuidado.",
+          "A literatura demonstra que a participação ativa do beneficiário e de sua família no planejamento da alta contribui para: maior adesão às estratégias de manutenção dos ganhos obtidos; fortalecimento da autonomia; redução da insegurança relacionada ao encerramento do tratamento; melhor compreensão dos resultados alcançados; prevenção de dependência excessiva dos serviços especializados.",
+          "A equipe assistencial deverá promover discussões transparentes sobre: expectativas relacionadas à alta; objetivos alcançados; dificuldades remanescentes; recursos de apoio disponíveis; estratégias de prevenção de regressões; possibilidades de acompanhamento futuro."
         ]
       },
       {
-        id: "sub-11-5",
-        title: "11.5 Indicadores de Alta Terapêutica",
+        id: "sub-11-4",
+        title: "11.4 Critérios e Indicadores para Alta Terapêutica",
         content: [
-          "Variáveis clínicas de monitoramento que atestam a elegibilidade de encerramento das sessões:"
-        ],
-        bullets: [
-          "Diminuição acentuada ou extinção de comportamentos disruptivos ou sintomas que prejudicavam as atividades de vida diária;",
-          "Melhoria significativa e manutenção comprovada da qualidade das dinâmicas de relações pessoais e sociais do menor;",
-          "Progressiva elevação de índices de autonomia, independência intelectual e habilidades de controle emocional;",
-          "Maturidade clínica para enfrentamento de frustrações normais da vida cotidiana e controle verbal de stress;",
-          "Evolução satisfatória comprovada no rendimento de metas pedagógicas escolares ou acadêmicas;",
-          "Consolidação analítica de ganhos acumulados ao longo dos semestres de tratamento e alcance das metas de participação."
+          "A alta poderá ser indicada quando observados, isolada ou conjuntamente, os seguintes critérios:",
+          "• Alcance dos Objetivos Terapêuticos: Cumprimento total ou parcial das metas previstas no PTI ou PTS; estabilização dos ganhos obtidos; evolução compatível com os objetivos inicialmente estabelecidos.",
+          "• Funcionalidade e Participação: Ampliação da autonomia nas atividades de vida diária; melhora da comunicação funcional; participação satisfatória nos ambientes familiar, escolar, comunitário ou ocupacional; generalização das habilidades aprendidas para contextos naturais; desenvolvimento de competências adaptativas.",
+          "• Estabilidade Clínica: Estabilidade comportamental e emocional; ausência de regressões significativas; redução da necessidade de suporte terapêutico intensivo.",
+          "• Recursos de Suporte: Fortalecimento das competências familiares; existência de rede de apoio social e comunitária; adequação dos ambientes frequentados pelo usuário.",
+          "• Autogerenciamento: Utilização das estratégias aprendidas durante o tratamento; capacidade de reconhecer dificuldades e buscar ajuda quando necessário.",
+          "Indicadores que subsidiam a decisão de alta: Remissão ou redução significativa de sintomas; melhora da qualidade das relações interpessoais; ampliação da participação social; aumento da autonomia e independência; fortalecimento da autorregulação; consolidação dos ganhos terapêuticos obtidos."
         ]
       },
       {
         id: "sub-11-6",
         title: "11.6 Modalidades de Alta Terapêutica",
         content: [
-          "Modelos regulatórios de processamento de encerramentos administrativos e clínicos de guias:"
-        ],
-        bullets: [
-          "Alta por Objetivos Alcançados: Quando há alcance pleno do prognóstico e das metas comportamentais, motoras ou cognitivas traçadas.",
-          "Alta por Estabilização Funcional (Do Platô Clínico): Quando a equipe constata que novos ganhos significativos não são prováveis mesmo sob manutenção de alta intensidade, indicando transição para suportes naturais no lar ou atenção primária.",
-          "Alta por Intercorrências Clínicas: Impeditivos agudos ou graves crônicos de ordem médica ou psiquiátrica que impossibilitem por tempo indeterminado as sessões presenciais, recomendando focar em outros tratamentos de base.",
-          "Alta a Pedido: Reclamação motivada de cancelamento ou solicitação oficial por escrito do beneficiário ou responsáveis após esclarecimentos técnicos sobre potenciais impactos.",
-          "Desligamento por Abandono: Caracterizado pela ocorrência de sucessivas faltas consecutivas injustificadas em conformidade com o enquadre clínico e prazo institucional.",
-          "Encaminhamento para Outros Serviços: Transição direta de uma especialidade para outra modalidade assistencial externa ou nível de atenção mais condizente."
+          "A alta poderá ocorrer nas seguintes situações regulamentadas:",
+          "• Alta por Objetivos Alcançados: Quando houver recuperação parcial ou total da funcionalidade esperada e estabilização dos ganhos obtidos.",
+          "• Alta por Estabilização Funcional: Quando a equipe concluir que novos ganhos significativos não são previsíveis com a continuidade da intervenção intensiva, recomendando acompanhamento em outro nível de cuidado.",
+          "• Alta por Intercorrências Clínicas: Quando condições clínicas ou psíquicas impeçam a permanência temporária no programa terapêutico, exigindo redirecionamento assistencial.",
+          "• Alta a Pedido: Quando solicitada pelo beneficiário ou responsável legal, após esclarecimentos sobre os possíveis impactos da interrupção do tratamento.",
+          "• Desligamento por Abandono: Caracterizado por faltas sucessivas não justificadas, conforme critérios institucionais previamente estabelecidos.",
+          "• Encaminhamento para Outros Serviços: Quando houver necessidade de continuidade do cuidado em outro serviço ou modalidade assistencial mais adequada às necessidades atuais do usuário."
         ]
       },
       {
         id: "sub-11-7",
-        title: "11.7 Orientações Pós-Alta e 11.8 Registro de Alta",
+        title: "11.7 Orientações Pós-Alta, Registro em Prontuário e Indicador de Qualidade",
         content: [
-          "• Toda alta clínica exige uma entrega documental detalhada aos pais contendo recomendações formais preventivas para evitar regressões comportamentais, planos de adaptações ambientais contínuas e indicações de participação esportiva e comunitária.",
-          "• O faturamento e fechamento definitivo da alta exige registro pormenorizado em prontuário de: termo de encerramento assinado pelas partes, data, modalidade de alta faturada, parecer clínico substanciando os critérios, cópia do plano de recomendações residenciais e plano de monitoramento preventivo futuro."
+          "• Orientações Pós-Alta e Continuidade do Cuidado: A alta deverá ser acompanhada de orientações formais ao beneficiário e à família, contemplando: recomendações para manutenção dos ganhos alcançados; estratégias de prevenção de regressões; adaptações ambientais necessárias; atividades favorecedoras da participação social; recursos comunitários disponíveis; critérios para retorno ou reavaliação.",
+          "• Registro da Alta Terapêutica: Toda alta deverá ser formalmente registrada em prontuário, contendo: data da alta; modalidade de alta; justificativa técnica; objetivos inicialmente propostos; metas alcançadas; evolução clínica e funcional; orientações fornecidas; encaminhamentos realizados; plano de acompanhamento futuro.",
+          "• Alta como Indicador de Qualidade Assistencial: A alta terapêutica constitui importante indicador de qualidade dos serviços especializados, refletindo a efetividade das intervenções realizadas e a capacidade do serviço de promover funcionalidade, autonomia, participação social, inclusão e qualidade de vida."
         ]
       }
     ]

@@ -3,7 +3,7 @@ import { chapters1to5, directorateAndCredits } from './chapters1to5';
 import { chapters6to11 } from './chapters6to11';
 import { chapters12to17, qualificationTable, codeGlosaTable } from './chapters12to17';
 import { chapters18to22, riskMatrix, requirementsEvaluated } from './chapters18to22';
-import { referencesList, anexo1Template, anexo2Schema, anexo3Schema } from './anexosAndRefs';
+import { referencesList, anexo1Template, anexo2Schema, anexo3Schema, confidentialityNotice } from './anexosAndRefs';
 
 // Combine all chapters in order
 export const allChapters: Chapter[] = [
@@ -23,7 +23,8 @@ export {
   referencesList,
   anexo1Template,
   anexo2Schema,
-  anexo3Schema
+  anexo3Schema,
+  confidentialityNotice
 };
 
 /**
