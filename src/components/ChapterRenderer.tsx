@@ -492,7 +492,11 @@ function IllustrationExplorer({ type }: IllustrationProps) {
       );
 
     case 'risks':
+    case 'risk':
       return <RiskMatrixExplorer />;
+
+    case 'prior-auth':
+      return <PriorAuthJourney />;
 
     case 'checklist':
       return <ANVISAChecklistExplorer />;
@@ -651,9 +655,9 @@ function AuditorExplorer() {
 function QualificationExplorer() {
   const [searchTerm, setSearchTerm] = useState<string>('');
 
-  const filtered = qualificationTable.rows.filter(row => 
-    row[0].toLowerCase().includes(searchTerm.toLowerCase()) || 
-    row[1].toLowerCase().includes(searchTerm.toLowerCase())
+  const filtered = qualificationTable.filter(item => 
+    item.area.toLowerCase().includes(searchTerm.toLowerCase()) || 
+    item.requirements.toLowerCase().includes(searchTerm.toLowerCase())
   );
 
   return (
@@ -691,10 +695,10 @@ function QualificationExplorer() {
           </thead>
           <tbody className="divide-y divide-[#CFD2D6]/30">
             {filtered.length > 0 ? (
-              filtered.map((row, idx) => (
+              filtered.map((item, idx) => (
                 <tr id={`row-qual-${idx}`} key={idx} className="hover:bg-[#EFF1F2]/30">
-                  <td className="py-3 px-4 font-bold text-[#212529]">{row[0]}</td>
-                  <td className="py-3 px-4 text-slate-800 leading-relaxed font-semibold">{row[1]}</td>
+                  <td className="py-3 px-4 font-bold text-[#212529]">{item.area}</td>
+                  <td className="py-3 px-4 text-slate-800 leading-relaxed font-semibold">{item.requirements}</td>
                 </tr>
               ))
             ) : (
@@ -1429,6 +1433,36 @@ function BiometricsFailsafe() {
             * Lembre-se, as justificativas manuais devem constar com anexos robustos de fotos ou diários datados no ato de conciliação.
           </p>
         </div>
+      </div>
+    </div>
+  );
+}
+
+function PriorAuthJourney() {
+  const steps = [
+    { step: "1. Solicitação Médica", desc: "Médico assistente emite laudo legível com diagnóstico (CID/DSM-V) e terapias indicadas." },
+    { step: "2. Entrada pelo Beneficiário ou Clínica", desc: "Envio via App Unimed Natal Cliente, portal web ou direcionamento pela clínica." },
+    { step: "3. Acolhimento e Auditoria Prévia", desc: "Para novos beneficiários, acolhimento inicial no Núcleo de Cuidado Integrado e análise técnica da requisição." },
+    { step: "4. Autorização e Encaminhamento", desc: "Acompanhamento em tempo real pelo aplicativo e direcionamento para a rede credenciada conforme região." }
+  ];
+
+  return (
+    <div id="illus-prior-auth-journey" className="bg-white p-6 md:p-8 rounded-[32px] border border-[#CFD2D6] shadow-xs text-left space-y-4">
+      <div className="flex items-center gap-2 border-b border-[#CFD2D6]/40 pb-3">
+        <CheckCircle className="h-5 w-5 text-[#20563D]" />
+        <div>
+          <h4 className="text-[#212529] font-serif italic text-base font-bold">Jornada do Cliente e Fluxo de Autorização Prévia (Capítulo 19)</h4>
+          <p className="text-slate-600 text-xs mt-0.5">Etapas padronizadas para solicitação, auditoria médica prévia e liberação assistencial</p>
+        </div>
+      </div>
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 pt-2">
+        {steps.map((s, idx) => (
+          <div key={idx} className="bg-[#EFF1F2]/60 p-4 rounded-2xl border border-[#CFD2D6]/50 space-y-2">
+            <span className="text-[10px] font-mono font-extrabold text-[#20563D] uppercase tracking-wider block bg-white/80 px-2 py-0.5 rounded-md w-fit">Etapa 0{idx + 1}</span>
+            <h5 className="font-bold text-xs text-[#212529]">{s.step}</h5>
+            <p className="text-[11px] text-slate-700 leading-relaxed">{s.desc}</p>
+          </div>
+        ))}
       </div>
     </div>
   );
